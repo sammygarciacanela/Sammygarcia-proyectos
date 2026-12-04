@@ -8,8 +8,8 @@ LV=open(f'{work}/vlist.txt','w'); LA=open(f'{work}/alist.txt','w')
 for i,(a,b) in enumerate(SEG):
     d=b-a; last=i==len(SEG)-1
     extra=f",tpad=stop_mode=clone:stop_duration={TOT-END:.2f}" if last else ""
-    run(['-ss',str(a),'-t',f'{d:.3f}','-i',raw,'-an','-vf',f'fps=30{extra}','-c:v','libx264','-preset','veryfast','-crf','12',f'{work}/s{i}.mp4'])
-    run(['-ss',str(a),'-t',f'{d:.3f}','-i',voice,'-af',f'afade=t=in:d=0.012,afade=t=out:st={d-0.018:.3f}:d=0.018','-c:a','pcm_f32le',f'{work}/a{i}.wav'])
+    run(['-ss',f'{a:.6f}','-t',f'{d:.6f}','-i',raw,'-an','-vf',f'fps=30{extra}','-frames:v',str(round(d*30)+(round((TOT-END)*30) if last else 0)),'-c:v','libx264','-preset','veryfast','-crf','12',f'{work}/s{i}.mp4'])
+    run(['-ss',str(a),'-t',f'{d:.6f}','-i',voice,'-af',f'afade=t=in:d=0.012,afade=t=out:st={d-0.018:.3f}:d=0.018','-c:a','pcm_f32le',f'{work}/a{i}.wav'])
     LV.write(f"file 's{i}.mp4'\n"); LA.write(f"file 'a{i}.wav'\n")
 LV.close(); LA.close()
 run(['-f','concat','-safe','0','-i',f'{work}/vlist.txt','-c','copy',f'{work}/base.mp4'])
