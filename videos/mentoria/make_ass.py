@@ -1,18 +1,16 @@
 import json,re,sys,unicodedata
 words=json.load(open(sys.argv[1])); out=sys.argv[2]
-SEG=[(0.00,4.20),(4.48,12.95),(13.28,16.12),(16.84,20.86),(21.00,38.74),(39.44,42.10)]
-def s2o(t):
-    o=0
-    for a,b in SEG:
-        if a-0.3<=t<=b+0.05: return o+max(0,t-a)
-        o+=b-a
-    return None
+import os;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from cfg import SEG,END,TOT,s2o,scene_out
+# Sammy dijo "in..." y se corrigió: se corta el "in" y queda "dependiente"
+for s in words:
+    for w in s['words']:
+        if w['w'].strip()=='independiente.': w['w']=' dependiente.'; w['s']=23.84
 W=[]
 for s in words:
     for w in s['words']:
         a=s2o(w['s']); b=s2o(w['e'])
         if a is not None: W.append(dict(w=w['w'].strip(),s=a,e=b if b is not None else a+0.3))
-END=39.93; TOT=43.8
 def ts(t):
     t=max(t,0); h=int(t//3600); m=int(t%3600//60); s=t%60; return f"{h}:{m:02d}:{s:05.2f}"
 norm=lambda s: unicodedata.normalize("NFD",re.sub(r"[^\wáéíóúñü]","",s.lower())).encode("ascii","ignore").decode()
@@ -42,16 +40,16 @@ a,b=0.0,4.25
 title(a,b,[("¿por",T("por")),("qué",T("qué")),("unos",T("unas")),("logran",T("logran"))],
       [[("10",T("diez")),("AÑOS",T("años"))],[("Y",T("y")),("OTROS",T("otras")),("EN",T("en",T("otras"))),("2?",T("dos?"))]]); hidden.append((a,b))
 # 2 MENTORES
-t=T("otra"); a,b=t-0.05,8.02
+t=T("otra"); a,b=t-0.05,scene_out(1)
 title(a,b,[("la",t),("diferencia:",T("tiene"))],[("MENTORES",T("mentores."))],size=140); hidden.append((a,b))
 # 3 ACELERAR
-t=T("acelerar"); a,b=t-0.1,19.53
+t=T("acelerar"); a,b=t-0.1,scene_out(3)
 title(a,b,[("un",a),("mentor",a+0.1),("te",a+0.2),("ayuda",a+0.3),("a",a+0.35)],[[("ACELERAR",t)],[("TU",T("tu",t)),("CRECIMIENTO",T("crecimiento."))]]); hidden.append((a,b))
 # 4 MÁS LEJOS
 t=T("ayudarte"); a,b=t-0.05,T("la",T("lejos."))-0.02
 title(a,b,[("te",t),("ayuda",t),("a",T("a",t)),("llegar",T("llegar"))],[("MÁS",T("más")),("LEJOS",T("lejos."))],size=140); hidden.append((a,b))
 # 5 MENTORÍA AHORRA
-t=T("mentoría"); a,b=t-0.1,32.86
+t=T("mentoría"); a,b=t-0.1,scene_out(5)
 title(a,b,[("la",T("la",t-0.3)),("mentoría",t)],[[("TE",T("te",t)),("AHORRA",T("ahorrar"))],[("AÑOS",T("éstos."))]],size=130); hidden.append((a,b))
 # 6 VISIÓN Y MADUREZ
 tn=T("no",T("buscar")); a,b=tn-0.1,END
