@@ -76,6 +76,6 @@ for n,c in enumerate(chunks):
     for i in c:
         w=re.sub(r"[.,¿?]","",W[i]['w']).lower()
         ws.append(f"{{\\c{GOLD}\\b1}}{w}{{\\c{WHITE}\\b0}}" if norm(w) in KEY else w)
-    dlg(0,a,b,"Sub","{\\an5\\pos(540,1330)}"+" ".join(ws))
+    dlg(0,a,b,"Sub","{\\an5\\pos(540,1510)}"+" ".join(ws))
 hdr=open(sys.argv[3]).read().split("[Events]")[0]+"[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
 open(out,"w").write(hdr+"\n".join(ev)+"\n"); print(len(ev),"eventos")
