@@ -37,7 +37,7 @@ vf=(f"[0:v]scale=w='2*trunc(1080*{Z}/2)':h='2*trunc(1920*{Z}/2)':eval=frame:flag
 # Música: el acorde final (compás 16 a 88 bpm = 43.636 s) cae en "¡TODO!" (END+0.97)
 off=43.636-(END+0.97)
 af=(f"[2:a]atrim=start={off:.3f},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=stereo,"
-    f"volume=-14dB,volume='if(lt(t,{END:.3f}),1,min(2.2,1+1.2*(t-{END:.3f})/0.9))':eval=frame,"
+    f"volume='pow(10,(-8+if(lt(t,12),9-3*t/12,if(lt(t,24),6-4*(t-12)/12,2)))/20)':eval=frame,volume='if(lt(t,{END:.3f}),1,min(2.2,1+1.2*(t-{END:.3f})/0.9))':eval=frame,"
     f"afade=t=in:d=1.2,afade=t=out:st={TOT-1.6:.3f}:d=1.6,atrim=0:{TOT:.3f}[m];"
     f"[1:a]aformat=sample_rates=48000:channel_layouts=stereo,apad=whole_dur={TOT:.3f}[vo];"
     f"[vo][m]amix=inputs=2:normalize=0:duration=first[aout]")
