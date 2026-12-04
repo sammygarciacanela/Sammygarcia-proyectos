@@ -8,7 +8,12 @@ LV=open(f'{work}/vlist.txt','w'); LA=open(f'{work}/alist.txt','w')
 for i,(a,b) in enumerate(SEG):
     d=b-a; last=i==len(SEG)-1
     extra=f",tpad=stop_mode=clone:stop_duration={TOT-END:.2f}" if last else ""
-    run(['-ss',f'{a:.6f}','-t',f'{d:.6f}','-i',raw,'-an','-vf',f'fps=30{extra}','-frames:v',str(round(d*30)+(round((TOT-END)*30) if last else 0)),'-c:v','libx264','-preset','veryfast','-crf','12',f'{work}/s{i}.mp4'])
+    if i==0:  # toma inicial a contraluz: aclarar el rostro, bajar el fondo quemado y dar contraste
+        mk=os.path.join(os.path.dirname(os.path.abspath(__file__)),'mask_rostro.png')
+        FX="split[o][b];[b]curves=all='0/0 0.25/0.34 0.55/0.63 1/1'[br];[o][br][mk]maskedmerge=planes=1,curves=all='0/0 0.12/0.08 0.55/0.52 0.85/0.76 1/0.92',eq=contrast=1.12:saturation=1.22,colorbalance=rm=0.03:gm=0.005:bm=-0.03:rh=0.02:bh=-0.02,hqdn3d=2:2:4:4,unsharp=5:5:0.5"
+        run(['-ss',f'{a:.6f}','-t',f'{d:.6f}','-i',raw,'-loop','1','-i',mk,'-filter_complex',f'[1:v]format=gray,format=yuv420p[mk];[0:v]fps=30,format=yuv420p,{FX}[out]','-map','[out]','-an','-frames:v',str(round(d*30)),'-c:v','libx264','-preset','veryfast','-crf','12',f'{work}/s{i}.mp4'])
+    else:
+     run(['-ss',f'{a:.6f}','-t',f'{d:.6f}','-i',raw,'-an','-vf',f'fps=30{extra}','-frames:v',str(round(d*30)+(round((TOT-END)*30) if last else 0)),'-c:v','libx264','-preset','veryfast','-crf','12',f'{work}/s{i}.mp4'])
     run(['-ss',str(a),'-t',f'{d:.6f}','-i',voice,'-af',f'afade=t=in:d=0.012,afade=t=out:st={d-0.018:.3f}:d=0.018','-c:a','pcm_f32le',f'{work}/a{i}.wav'])
     LV.write(f"file 's{i}.mp4'\n"); LA.write(f"file 'a{i}.wav'\n")
 LV.close(); LA.close()
