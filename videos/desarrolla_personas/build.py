@@ -4,7 +4,7 @@
 import os,sys,json,re,unicodedata,subprocess,numpy as np,cv2,soundfile as sf
 W=sys.argv[1]; FPS=30; OW,OH=1080,1920
 CLIPS=[(6086,[(0.00,13.60)],670),
-       (6091,[(9.30,45.80),(46.62,81.00)],760),          # se quita el "construy y" repetido
+       (6091,[(9.30,45.66),(46.55,81.00)],760),          # se quita el "construy... y" (corte en el silencio antes de "desarrolla")
        (6094,[(17.70,40.75),(66.30,70.50)],760)]         # cierre: toma limpia "si quieres entender..."
 q=lambda t:round(t*FPS)/FPS
 def keep_ranges(n,rngs):
