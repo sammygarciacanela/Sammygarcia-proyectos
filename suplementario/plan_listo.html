@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+:root{--ink:#111214;--gold:#B8902E;--gold2:#E2BC55;--paper:#F7F6F2;--line:#E6E3DA;--mut:#6B6B6B}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1275px;height:1650px;background:var(--paper);font-family:'Inter',sans-serif;color:var(--ink);padding:90px 96px 70px;position:relative}
+.eyebrow{font-size:20px;letter-spacing:.32em;text-transform:uppercase;color:var(--mut);font-weight:600}
+h1{font-family:'Inter Display';font-weight:900;font-size:128px;line-height:.98;letter-spacing:-.02em;margin-top:22px}
+h1 span{display:block;color:var(--gold)}
+.price{position:absolute;top:96px;right:96px;width:330px;background:var(--ink);border-radius:30px;padding:34px 34px 30px;text-align:right;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.price small{display:block;color:#bdbdbd;font-size:18px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.price b{display:block;font-family:'Inter Display';font-weight:900;font-size:104px;color:var(--gold2);line-height:1;margin-top:6px}
+.price i{display:block;font-style:normal;color:#fff;font-weight:700;font-size:28px}
+.price em{display:block;font-style:normal;color:#9a9a9a;font-size:17px;margin-top:10px}
+.lead{font-size:28px;line-height:1.45;color:#3b3b3b;margin-top:40px;max-width:980px}
+.lead b{color:var(--ink)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:52px}
+.dark{background:var(--ink);border-radius:28px;padding:40px 40px 34px}
+.dark .tag{color:#9a9a9a;font-size:17px;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+.big{background:#1c1d20;border-radius:20px;padding:26px 28px;margin-top:22px}
+.big b{font-family:'Inter Display';font-weight:900;font-size:76px;color:var(--gold2);line-height:1}
+.big p{color:#fff;font-weight:700;font-size:23px;margin-top:8px}
+.big span{color:#9a9a9a;font-size:18px;display:block;margin-top:6px}
+.card{background:#fff;border:1px solid var(--line);border-radius:28px;padding:36px 38px}
+.card .tag{color:var(--mut);font-size:16px;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+.card h3{font-family:'Inter Display';font-weight:800;font-size:38px;margin:8px 0 14px}
+.row{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:15px 0;font-size:22px;color:#444}
+.row:last-child{border-bottom:0}
+.row b{color:var(--ink);font-weight:800}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:34px}
+.mini div{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px 26px}
+.mini small{display:block;color:var(--mut);font-size:15px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.mini p{font-weight:800;font-size:23px;margin-top:8px;line-height:1.3}
+.foot{position:absolute;left:96px;right:96px;bottom:70px;display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid var(--ink);padding-top:28px}
+.foot small{display:block;color:var(--mut);font-size:15px;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+.foot b{display:block;font-family:'Inter Display';font-weight:900;font-size:40px;margin-top:4px}
+.foot p{color:#555;font-size:19px;margin-top:4px}
+.cta{text-align:right;font-size:22px;font-weight:700;max-width:430px;line-height:1.35}
+.cta span{color:var(--gold)}
+</style></head><body>
+<div class="eyebrow">Propuesta para [Nombre del cliente]</div>
+<h1>Tu plan<span>está listo</span></h1>
+<div class="price"><small>Desde</small><b>$5.11</b><i>al día</i><em>Se paga $[___] anual</em></div>
+<p class="lead">Un plan que te paga <b>efectivo directo a ti</b> cuando vas al médico, compras medicinas o te hospitalizan. <b>Tú decides en qué usarlo.</b></p>
+<div class="grid">
+  <div class="dark"><div class="tag">Si te hospitalizan</div>
+    <div class="big"><b>$4,000</b><p>por cada día en el hospital</p><span>hasta [__] días al año</span></div>
+    <div class="big"><b>+ $4,000</b><p>más por día en cuidados intensivos</p><span>hasta [__] días al año</span></div>
+  </div>
+  <div class="card"><div class="tag">Para el día a día</div><h3>Médicos y medicinas</h3>
+    <div class="row">Médico virtual<b>$0</b></div>
+    <div class="row">Visitas al médico / urgent care<b>[__] al año</b></div>
+    <div class="row">Medicina de marca<b>Te paga $[__]</b></div>
+    <div class="row">Medicina genérica<b>Te paga $[__]</b></div>
+    <div class="row">Pruebas de laboratorio<b>[__] al año</b></div>
+    <div class="row">Sala de emergencias<b>[__] al año</b></div>
+    <div class="row">Chequeo preventivo<b>Sin espera</b></div>
+  </div>
+</div>
+<div class="mini">
+  <div><small>Médico virtual</small><p>Consultas sin costo, 24/7</p></div>
+  <div><small>Recetas</small><p>Te paga hasta 12 recetas el primer año</p></div>
+  <div><small>Hospital</small><p>$4,000 en efectivo por día</p></div>
+</div>
+<div class="foot">
+  <div><small>Tu agente</small><b>Sammy García</b><p>Seguros · Liderazgo · @sammygarcia</p></div>
+  <div class="cta">¿Lo aseguramos? <span>Escríbeme por WhatsApp</span> y lo dejamos listo hoy.</div>
+</div>
+</body></html>
