@@ -6,7 +6,8 @@ import sys,json,subprocess,numpy as np,cv2,soundfile as sf
 W=sys.argv[1]; OUT=sys.argv[2]           # W: carpeta con in.mp4, raw.wav, rms.npy
 FPS=25; SW,SH=1920,1440; OW,OH=1920,1080
 # ---------- intervalos que se conservan (tiempo de origen)
-BASE=[(2.40,36.75),(48.45,217.30)]
+BASE=[(12.45,36.75),(48.45,217.30)]   # sin la entrada en cámara ni el "Ok"
+PRE=3.0   # portada limpia antes de la voz
 r=np.load(f'{W}/rms.npy'); sp=r>-45
 sil=[];i=0;n=len(sp)
 while i<n:
@@ -27,15 +28,15 @@ for a,b in BASE:
 q=lambda t:round(t*FPS)/FPS
 KEEP=[(q(a),q(b)) for a,b in KEEP if q(b)>q(a)]
 def s2o(t):
-    o=0
+    o=PRE
     for a,b in KEEP:
         if t<a: return o
         if t<=b: return o+t-a
         o+=b-a
     return o
-TOT=sum(b-a for a,b in KEEP)
+TOT=PRE+sum(b-a for a,b in KEEP)
 # ---------- modo visual por tiempo de origen
-MODES=[(0,'cam'),(12.6,'card'),(24.3,'scr'),(48.45,'card'),(86.4,'scr')]
+MODES=[(0,'card'),(24.3,'scr'),(48.45,'card'),(86.4,'scr')]
 def mode(t): return [m for s,m in MODES if t>=s][-1]
 def B(x0,y0,w): return (x0+w/2,y0+w*9/32,w)          # caja 16:9 -> (cx,cy,ancho)
 TABLE=B(0,300,1920); ADD=B(880,820,1040); EDIT=B(340,300,1360)
@@ -68,6 +69,8 @@ enc=subprocess.Popen(['ffmpeg','-nostdin','-v','error','-y','-f','rawvideo','-pi
     '-c:v','libx264','-preset','medium','-crf','20','-pix_fmt','yuv420p',f'{W}/mudo.mp4'],stdin=subprocess.PIPE)
 fs=SW*SH*3; idx=0; last=None; hold=None; XF=0.4; nout=0
 keepf=[(round(a*FPS),round(b*FPS)) for a,b in KEEP]
+for _ in range(round(PRE*FPS)): enc.stdin.write(CARD.tobytes()); nout+=1
+last=('card',CARD)
 while True:
     buf=dec.stdout.read(fs)
     if len(buf)<fs: break
@@ -86,7 +89,7 @@ enc.stdin.close(); enc.wait(); dec.wait()
 a,sr=sf.read(f'{W}/raw.wav'); F=int(0.010*sr); P=[]
 for s,e in KEEP:
     x=a[int(s*sr):int(e*sr)].copy(); x[:F]*=np.linspace(0,1,F); x[-F:]*=np.linspace(1,0,F); P.append(x)
-y=np.concatenate(P); sf.write(f'{W}/voz.wav',y,sr,subtype='FLOAT')
+y=np.concatenate([np.zeros(int(PRE*sr))]+P); sf.write(f'{W}/voz.wav',y,sr,subtype='FLOAT')
 # ---------- rótulos y tarjetas (ASS)
 def ts(x): x=max(x,0); h=int(x//3600);m=int(x%3600//60);s=x%60;return f"{h}:{m:02d}:{s:05.2f}"
 ev=[]
@@ -98,8 +101,11 @@ def head(t0,t1,paso,tit):
 def txt(t0,t1,style,x,y,s,extra=''):
     ev.append(f"Dialogue: 2,{ts(s2o(t0))},{ts(s2o(t1))},{style},,0,0,0,,{{\\an7\\pos({x},{y})\\fad(350,250){extra}}}{s}")
 # portada sobre la cámara
-txt(3.0,12.4,'CKick',110,820,'TUTORIAL ONESOURCE')
-txt(3.0,12.4,'CBigS',106,868,'Cómo subir los códigos de tus productos')
+def cov(a,b,style,x,y,s): ev.append(f"Dialogue: 2,{ts(a)},{ts(b)},{style},,0,0,0,,{{\\an7\\pos({x},{y})\\fad(500,300)}}{s}")
+cov(0.2,PRE-0.05,'CKick',160,330,'TUTORIAL · ONESOURCE')
+cov(0.2,PRE-0.05,'CBig',156,390,'Cómo obtener y subir')
+cov(0.2,PRE-0.05,'CGold',156,520,'tus códigos')
+cov(0.6,PRE-0.05,'CSub',160,700,'Agent Number Setup · paso a paso')
 # tarjeta 1
 txt(12.9,24.2,'CKick',160,330,'ANTES DE EMPEZAR')
 txt(12.9,24.2,'CBig',156,390,'Regístrate y espera')
