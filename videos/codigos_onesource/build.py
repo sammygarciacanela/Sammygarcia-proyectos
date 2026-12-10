@@ -6,8 +6,8 @@ import sys,json,subprocess,numpy as np,cv2,soundfile as sf
 W=sys.argv[1]; OUT=sys.argv[2]           # W: carpeta con in.mp4, raw.wav, rms.npy
 FPS=25; SW,SH=1920,1440; OW,OH=1920,1080
 # ---------- intervalos que se conservan (tiempo de origen)
-BASE=[(12.45,36.75),(48.45,217.30)]   # sin la entrada en cámara ni el "Ok"
-PRE=1.0   # portada: la voz entra al segundo
+BASE=[(24.30,36.75),(48.45,217.30)]   # sin la entrada en cámara ni el "Ok"
+PRE=2.0   # portada sola 2 s; sigue 1 s más bajo la voz
 r=np.load(f'{W}/rms.npy'); sp=r>-45
 sil=[];i=0;n=len(sp)
 while i<n:
@@ -36,7 +36,7 @@ def s2o(t):
     return o
 TOT=PRE+sum(b-a for a,b in KEEP)
 # ---------- modo visual por tiempo de origen
-MODES=[(0,'card'),(24.3,'scr'),(48.45,'card'),(86.4,'scr')]
+MODES=[(0,'card'),(25.5,'scr'),(48.45,'card'),(86.4,'scr')]
 def mode(t): return [m for s,m in MODES if t>=s][-1]
 def B(x0,y0,w): return (x0+w/2,y0+w*9/32,w)          # caja 16:9 -> (cx,cy,ancho)
 TABLE=B(0,300,1920); ADD=B(880,820,1040); EDIT=B(340,300,1360)
@@ -102,16 +102,12 @@ def txt(t0,t1,style,x,y,s,extra=''):
     ev.append(f"Dialogue: 2,{ts(s2o(t0))},{ts(s2o(t1))},{style},,0,0,0,,{{\\an7\\pos({x},{y})\\fad(350,250){extra}}}{s}")
 # portada sobre la cámara
 def cov(a,b,style,x,y,s): ev.append(f"Dialogue: 2,{ts(a)},{ts(b)},{style},,0,0,0,,{{\\an7\\pos({x},{y})\\fad(500,300)}}{s}")
-cov(0.1,s2o(15.4),'CKick',160,330,'TUTORIAL · ONESOURCE')
-cov(0.1,s2o(15.4),'CBig',156,390,'Cómo obtener y subir')
-cov(0.1,s2o(15.4),'CGold',156,520,'tus códigos')
-cov(0.3,s2o(15.4),'CSub',160,700,'Agent Number Setup · paso a paso')
+cov(0.1,s2o(25.45),'CKick',160,330,'TUTORIAL · ONESOURCE')
+cov(0.1,s2o(25.45),'CBig',156,390,'Cómo obtener y subir')
+cov(0.1,s2o(25.45),'CGold',156,520,'tus códigos')
+cov(0.3,s2o(25.45),'CSub',160,700,'Agent Number Setup · paso a paso')
 # tarjeta 1
-txt(15.6,24.2,'CKick',160,330,'ANTES DE EMPEZAR')
-txt(15.6,24.2,'CBig',156,390,'Regístrate y espera')
-txt(15.6,24.2,'CGold',156,520,'24 horas')
-txt(16.4,24.2,'CSub',160,700,'Después de 24 horas ya puedes entrar a la plataforma para empezar a vender.')
-head(24.3,36.75,'PASO 1 · ENTRA A ONESOURCE','Manage Enrollment Profile')
+head(25.5,36.75,'PASO 1 · ENTRA A ONESOURCE','Manage Enrollment Profile')
 # tarjeta 2 y 3
 txt(48.7,60.4,'CKick',160,330,'PASO 2 · EL PORTAL DE CÓDIGOS')
 txt(48.7,60.4,'CBig',156,390,'Aquí subes el código')
