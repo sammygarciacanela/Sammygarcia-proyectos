@@ -7,14 +7,14 @@ W=sys.argv[1]; OUT=sys.argv[2]           # W: carpeta con in.mp4, raw.wav, rms.n
 FPS=25; SW,SH=1920,1440; OW,OH=1920,1080
 # ---------- intervalos que se conservan (tiempo de origen)
 BASE=[(12.45,36.75),(48.45,217.30)]   # sin la entrada en cámara ni el "Ok"
-PRE=3.0   # portada limpia antes de la voz
+PRE=1.0   # portada: la voz entra al segundo
 r=np.load(f'{W}/rms.npy'); sp=r>-45
 sil=[];i=0;n=len(sp)
 while i<n:
     if not sp[i]:
         j=i
         while j<n and not sp[j]: j+=1
-        if j-i>=40: sil.append((i/100,j/100))
+        if j-i>=25: sil.append((i/100,j/100))
         i=j
     else: i+=1
 KEEP=[]
@@ -22,7 +22,7 @@ for a,b in BASE:
     cur=a
     for s,e in sil:
         if e<=a or s>=b: continue
-        c0,c1=max(s,a)+0.15,min(e,b)-0.15
+        c0,c1=max(s,a)+0.09,min(e,b)-0.09
         if c1-c0>0.08 and c0>cur: KEEP.append((cur,c0)); cur=c1
     KEEP.append((cur,b))
 q=lambda t:round(t*FPS)/FPS
@@ -102,15 +102,15 @@ def txt(t0,t1,style,x,y,s,extra=''):
     ev.append(f"Dialogue: 2,{ts(s2o(t0))},{ts(s2o(t1))},{style},,0,0,0,,{{\\an7\\pos({x},{y})\\fad(350,250){extra}}}{s}")
 # portada sobre la cámara
 def cov(a,b,style,x,y,s): ev.append(f"Dialogue: 2,{ts(a)},{ts(b)},{style},,0,0,0,,{{\\an7\\pos({x},{y})\\fad(500,300)}}{s}")
-cov(0.2,PRE-0.05,'CKick',160,330,'TUTORIAL · ONESOURCE')
-cov(0.2,PRE-0.05,'CBig',156,390,'Cómo obtener y subir')
-cov(0.2,PRE-0.05,'CGold',156,520,'tus códigos')
-cov(0.6,PRE-0.05,'CSub',160,700,'Agent Number Setup · paso a paso')
+cov(0.1,s2o(15.4),'CKick',160,330,'TUTORIAL · ONESOURCE')
+cov(0.1,s2o(15.4),'CBig',156,390,'Cómo obtener y subir')
+cov(0.1,s2o(15.4),'CGold',156,520,'tus códigos')
+cov(0.3,s2o(15.4),'CSub',160,700,'Agent Number Setup · paso a paso')
 # tarjeta 1
-txt(12.9,24.2,'CKick',160,330,'ANTES DE EMPEZAR')
-txt(12.9,24.2,'CBig',156,390,'Regístrate y espera')
-txt(12.9,24.2,'CGold',156,520,'24 horas')
-txt(14.6,24.2,'CSub',160,700,'Después de 24 horas ya puedes entrar a la plataforma para empezar a vender.')
+txt(15.6,24.2,'CKick',160,330,'ANTES DE EMPEZAR')
+txt(15.6,24.2,'CBig',156,390,'Regístrate y espera')
+txt(15.6,24.2,'CGold',156,520,'24 horas')
+txt(16.4,24.2,'CSub',160,700,'Después de 24 horas ya puedes entrar a la plataforma para empezar a vender.')
 head(24.3,36.75,'PASO 1 · ENTRA A ONESOURCE','Manage Enrollment Profile')
 # tarjeta 2 y 3
 txt(48.7,60.4,'CKick',160,330,'PASO 2 · EL PORTAL DE CÓDIGOS')
