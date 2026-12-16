@@ -1,0 +1,1545 @@
+[
+ {
+  "p": "gen",
+  "q": [
+   "en que estados se vende",
+   "en que estados estan los productos",
+   "que producto vendo en mi estado",
+   "estados accident assure hospital assure"
+  ],
+  "a": "• Hospital Assure: solo en CA, ID, IL, LA, MO, UT, VA, VI y WV. En Utah se vende Hospital Assure, no la Indemnización hospitalaria (H4).\n• AccidentAssure: solo en CA, ID, IL, LA, MO, VA, VI y WV. En Utah se vende Accidente (Accident Insurance A4), no AccidentAssure.\n• En los demás estados (por ejemplo Florida o Texas) se venden Indemnización hospitalaria (H4), Accidente (A4) y Enfermedades graves / Active Care. La disponibilidad exacta de cláusulas varía por estado: confírmala en WNbizlink.com.",
+  "src": "Indicación de la agencia (CFAG) · ficha A3-BOOK-AGT-SP-1218 en WNbizlink"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "accidente en utah",
+   "que accidente vendo en utah",
+   "utah accident insurance"
+  ],
+  "a": "En Utah se vende Accidente (Accident Insurance A4), NO AccidentAssure. Para hospital en Utah se vende Hospital Assure, no Indemnización hospitalaria.",
+  "src": "Indicación de la agencia (CFAG)"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "cubre aborto",
+   "aborto hospital",
+   "paga un aborto"
+  ],
+  "a": "No. El aborto no está cubierto en las pólizas de hospital (Indemnización hospitalaria ni Hospital Assure). Lo que sí se cubre es cualquier hospitalización por complicación del embarazo.",
+  "src": "Regla de la agencia (Sammy, 16-dic)"
+ },
+ {
+  "p": "ha",
+  "q": [
+   "cubre aborto hospital assure",
+   "aborto hospital assure"
+  ],
+  "a": "No. El aborto no está cubierto en las pólizas de hospital (Indemnización hospitalaria ni Hospital Assure). Lo que sí se cubre es cualquier hospitalización por complicación del embarazo.",
+  "src": "Regla de la agencia (Sammy, 16-dic)"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "cubre embarazo parto hospital",
+   "maternidad cesárea",
+   "cubre el embarazo",
+   "esta embarazada puede comprar",
+   "in vitro ivf fertilizacion",
+   "complicacion del embarazo",
+   "aborto cubre",
+   "planificar embarazo hospital",
+   "esta haciendo in vitro",
+   "tratamiento de fertilidad in vitro",
+   "clienta embarazada hospital",
+   "parto antes de 10 meses",
+   "10 meses embarazo hospital",
+   "cuando cubre el parto"
+  ],
+  "a": "Sí, el embarazo se cubre en las dos pólizas de hospital (Indemnización hospitalaria y Hospital Assure), así:\n1. La clienta no puede estar embarazada (ni en tratamiento de fertilidad) cuando compra la póliza. Si ya está embarazada, NO puede comprarla.\n2. El parto normal (o una cesárea que no sea por complicación) se cubre solo si ocurre después de 10 meses desde la fecha de vigencia. Eso son los primeros 31 días más los 9 meses del embarazo: cuando la póliza ya fue sometida, emitida, aprobada, pagada y está vigente, y pasaron 31 días, la clienta puede empezar a planificar su embarazo.\n3. Si hace fertilización in vitro (IVF), aplican las mismas reglas 1 y 2.\n4. Si sale embarazada antes de que la póliza esté vigente o dentro de esos 31 días, la hospitalización de ese parto NO se cubre.\n5. Las complicaciones del embarazo se cubren igual que cualquier otro beneficio. Si da a luz antes de los 10 meses por una complicación, y ya cumplió los requisitos de suscripción, sí se cubre.\n6. Si el bebé nace con una condición, su hospitalización se cubre, siempre que la póliza ya estuviera emitida. El recién nacido está cubierto desde que nace; para mantenerlo hay que avisar por escrito dentro de 31 días.\n7. El aborto no está cubierto.\n• El embarazo de una hija dependiente no se cubre (sus complicaciones sí).",
+  "src": "Guías y folletos de hospital (embarazo 10 meses, complicaciones, hijo dependiente) explicados según Sammy 16-dic"
+ },
+ {
+  "p": "ha",
+  "q": [
+   "cubre embarazo parto hospital hospital assure",
+   "maternidad cesárea",
+   "cubre el embarazo",
+   "esta embarazada puede comprar",
+   "in vitro ivf fertilizacion",
+   "complicacion del embarazo",
+   "aborto cubre",
+   "planificar embarazo hospital",
+   "esta haciendo in vitro",
+   "tratamiento de fertilidad in vitro",
+   "clienta embarazada hospital",
+   "parto antes de 10 meses",
+   "10 meses embarazo hospital",
+   "cuando cubre el parto"
+  ],
+  "a": "Sí, el embarazo se cubre en las dos pólizas de hospital (Indemnización hospitalaria y Hospital Assure), así:\n1. La clienta no puede estar embarazada (ni en tratamiento de fertilidad) cuando compra la póliza. Si ya está embarazada, NO puede comprarla.\n2. El parto normal (o una cesárea que no sea por complicación) se cubre solo si ocurre después de 10 meses desde la fecha de vigencia. Eso son los primeros 31 días más los 9 meses del embarazo: cuando la póliza ya fue sometida, emitida, aprobada, pagada y está vigente, y pasaron 31 días, la clienta puede empezar a planificar su embarazo.\n3. Si hace fertilización in vitro (IVF), aplican las mismas reglas 1 y 2.\n4. Si sale embarazada antes de que la póliza esté vigente o dentro de esos 31 días, la hospitalización de ese parto NO se cubre.\n5. Las complicaciones del embarazo se cubren igual que cualquier otro beneficio. Si da a luz antes de los 10 meses por una complicación, y ya cumplió los requisitos de suscripción, sí se cubre.\n6. Si el bebé nace con una condición, su hospitalización se cubre, siempre que la póliza ya estuviera emitida. El recién nacido está cubierto desde que nace; para mantenerlo hay que avisar por escrito dentro de 31 días.\n7. El aborto no está cubierto.\n• El embarazo de una hija dependiente no se cubre (sus complicaciones sí).",
+  "src": "Guías y folletos de hospital (embarazo 10 meses, complicaciones, hijo dependiente) explicados según Sammy 16-dic"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "período de espera enfermedades graves",
+   "cuántos días de espera tiene critical illness active care",
+   "cuándo empieza a cubrir cáncer infarto"
+  ],
+  "a": "Tiene un período de espera de 30 días. Si la persona es diagnosticada, tratada o tiene un síntoma claro u obvio de una enfermedad grave en los primeros 30 días de cobertura, no se paga la suma global.\n• Si eso pasa durante el período de espera, el cliente puede anular la póliza desde su fecha de vigencia y recibir el reembolso completo de las primas pagadas.\n• En las cláusulas de cáncer (R2145), corazón (R2146) y afecciones graves (R2147) también hay 30 días; y si el diagnóstico cae en esos 30 días, los beneficios de la cláusula solo se pagan para tratamiento que empiece después de 12 meses.",
+  "src": "Guía Enfermedades graves, Sección 2, pág. 13 · Sección 3, págs. 15, 20 y 23"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "qué es afección preexistente en enfermedades graves",
+   "condición preexistente critical illness",
+   "cubre si ya tenía la enfermedad antes",
+   "cubre si ya tuvo cancer antes",
+   "ya tuvo cancer califica",
+   "cliente que ya tuvo un infarto"
+  ],
+  "a": "Afección preexistente es una condición con síntomas que harían que una persona prudente buscara diagnóstico, atención o tratamiento en los 12 meses antes de la fecha de vigencia, o una condición por la que un médico recomendó o dio tratamiento o recetó medicamentos en esos 12 meses. Puede existir aunque todavía no esté diagnosticada.\n• No se pagan beneficios por una afección preexistente durante los primeros 12 meses después de la fecha de vigencia de esa persona.",
+  "src": "Guía Enfermedades graves, Sección 2, pág. 13"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "edades de emisión enfermedades graves",
+   "hasta qué edad se vende active care critical illness",
+   "edad máxima para emitir",
+   "hasta que edad puedo vender enfermedades graves cancer"
+  ],
+  "a": "Asegurado principal y cónyuge: de 18 a 85 años para la póliza básica y las cláusulas. Excepciones: cláusula ROP/CV de 18 a 75 años y cláusula de UCI de 18 a 64 años.\n• Hijos: desde el nacimiento hasta los 26 años (puede variar por estado), estudien o no.",
+  "src": "Guía Enfermedades graves, Sección 2, pág. 7"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "montos de suma global enfermedades graves",
+   "cuánto paga critical illness",
+   "qué beneficio se puede escoger"
+  ],
+  "a": "La suma global se escoge entre $5,000, $10,000, $20,000, $30,000, $40,000, $50,000, $60,000, $70,000, $80,000, $90,000 o $100,000. Se paga al primer diagnóstico después de la fecha de vigencia.\n• Hay 3 opciones de cobertura: solo cáncer, solo ataque cardíaco/accidente cerebrovascular, o cáncer más ataque cardíaco/accidente cerebrovascular.\n• Cónyuge: igual que el principal. Hijos: 50% del principal.",
+  "src": "Guía Enfermedades graves, Sección 2, pág. 8"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "qué porcentaje paga cada enfermedad",
+   "paga carcinoma in situ",
+   "angioplastia stent bypass cuánto paga",
+   "AIT derrame",
+   "cuanto paga si le da un infarto",
+   "cuanto paga cancer infarto derrame"
+  ],
+  "a": "Cáncer (invasivo) 100%, carcinoma in situ 25%. Ataque cardíaco 100%, accidente cerebrovascular 100%, cirugía de derivación coronaria (bypass) 50%, angioplastia 25%, endoprótesis vascular (stent) 25%, AIT 25%.\n• Lo que se paga en porcentajes menores se descuenta del total; nunca se paga más del 100% de la suma global por persona (en el plan combinado, por categoría).\n• Bypass, angioplastia y stent deben ser por enfermedad arterial coronaria; si se hacen varios a la vez, se paga solo el de mayor porcentaje.",
+  "src": "Guía Enfermedades graves, Sección 2, págs. 8-12"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "cubre cáncer de piel",
+   "melanoma paga"
+  ],
+  "a": "Sí, paga un beneficio de $300 una vez que se diagnostica cáncer de piel (melanoma y no melanoma). No reduce la suma global. El cáncer de piel no cobra la suma global.",
+  "src": "Guía Enfermedades graves, Sección 2, págs. 9 y 12"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "paga si le da cáncer otra vez",
+   "diagnóstico posterior recurrente",
+   "segundo cáncer segundo infarto"
+  ],
+  "a": "Sí, tiene beneficio de suma global por diagnóstico posterior (cáncer, o ataque cardíaco/accidente cerebrovascular) según los meses desde el diagnóstico anterior: 0-12 meses 0%, 13-24 meses 20%, 25-36 meses 40%, 37-48 meses 60%, 49-60 meses 80%, 61 meses o más 100%.\n• Excluye cáncer de piel, carcinoma in situ, bypass, angioplastia, stent y AIT.\n• Se restablece después de cada diagnóstico posterior, y ambos diagnósticos deben ocurrir con la póliza en vigor.",
+  "src": "Guía Enfermedades graves, Sección 2, págs. 9, 11 y 12"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "beneficio de atención anual cáncer 75",
+   "atención anual infarto"
+  ],
+  "a": "Paga $75 en el primer aniversario después de pagarse la suma global, hasta 5 años. En cáncer excluye cáncer de piel y carcinoma in situ; en corazón excluye bypass, angioplastia, stent y AIT.",
+  "src": "Guía Enfermedades graves, Sección 2, pág. 13"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "paga si se diagnostica después de muerto",
+   "diagnóstico después de la muerte"
+  ],
+  "a": "Sí. Se paga el beneficio incluso cuando la enfermedad grave especificada no se diagnostica hasta después de la muerte.",
+  "src": "Guía Enfermedades graves, Sección 2, págs. 9-11"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "peso y estatura enfermedades graves",
+   "tabla de altura peso corazón",
+   "build chart"
+  ],
+  "a": "Sí hay límite de altura/peso, pero solo cuando se pide el plan con ataque cardíaco/accidente cerebrovascular o la cláusula R2146; aplica al asegurado y al cónyuge. Ejemplos (peso máximo mujer/hombre en libras): 5'0\" 193/205; 5'4\" 214/226; 5'6\" 223/239; 5'8\" 233/251; 5'10\" 249/267; 6'0\" 263/280.",
+  "src": "Guía Enfermedades graves, Sección 2, pág. 10 · Sección 3, pág. 23"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "preguntas de salud emisión simplificada",
+   "si contesta sí a una pregunta de salud",
+   "todas las preguntas deben ser no"
+  ],
+  "a": "Es emisión simplificada: todas las preguntas de salud deben contestarse \"no\" para ser elegible.\n• Todos en la familia deben tener la misma cobertura.\n• Si alguien no califica para un tipo (por ejemplo cáncer), puede pedir otro tipo (ataque cardíaco/accidente cerebrovascular), o la familia puede pedir sin la persona que no califica.\n• Se revisan medicamentos recetados si el solicitante tiene 65 años o más o la suma global es $60,000 o más.",
+  "src": "Guía Enfermedades graves, Sección 4, pág. 27"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "cuánto máximo puede tener una persona enfermedades graves",
+   "límite 110000",
+   "reemplazar otra póliza con critical illness"
+  ],
+  "a": "Una persona no puede tener más de $110,000 de suma global por cáncer o ataque cardíaco/accidente cerebrovascular sumando todas las fuentes (lo mismo para la cláusula de afecciones graves).\n• No se puede reemplazar una cobertura actual con este seguro.\n• Beneficios de hospitalización: máximo $1,000 por persona por día sumando todas las pólizas. Cláusula de UCI: máximo $750 por día.",
+  "src": "Guía Enfermedades graves, Sección 4, pág. 28"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "quién puede estar asegurado enfermedades graves",
+   "planes individual cónyuge hijos familia",
+   "quién cuenta como hijo",
+   "la poliza de cancer cubre a los hijos",
+   "enfermedades graves cubre a los hijos",
+   "agregar hijos a critical illness"
+  ],
+  "a": "Planes: Individual, Individual + cónyuge, Individual + hijo(s) y Familiar.\n• Cónyuge: legalmente casado con el titular en la fecha de vigencia.\n• Hijos: naturales, hijastros, adoptados, en adopción, de acogida o bajo custodia por tribunal, que no estén casados, dependan del titular o cónyuge y tengan menos de 26 años.\n• Recién nacidos están cubiertos desde el nacimiento, pero hay que avisar por escrito (nombre y fecha de nacimiento) y pagar prima adicional si aplica dentro de 31 días.",
+  "src": "Guía Enfermedades graves, Sección 4, pág. 27"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "fumador tarifa enfermedades graves",
+   "si el cónyuge fuma"
+  ],
+  "a": "Las clases de riesgo son fumador y no fumador. En Individual + cónyuge y Familiar, si el principal o el cónyuge fuma, toda la póliza se tarifa como fumador. A los hijos se les cobra una tarifa adicional.",
+  "src": "Guía Enfermedades graves, Sección 2, pág. 7"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "cuándo entra en vigor la póliza enfermedades graves",
+   "fecha de vigencia",
+   "fecha efectiva",
+   "cuando empieza la cobertura enfermedades graves"
+  ],
+  "a": "En negocio de consumidor (individual), la fecha de vigencia es la fecha en que la solicitud llega a la oficina central, salvo que se pida otra; nunca puede ser antes de esa fecha.\n• En el lugar de trabajo: siempre el día 1 del mes. Si llega el día 15 o antes, el 1 del mes siguiente; si llega después del 15, el 1 del mes subsiguiente.",
+  "src": "Guía Enfermedades graves, Sección 5, pág. 29"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "prima mínima enfermedades graves",
+   "pago mínimo mensual"
+  ],
+  "a": "La prima mínima es de $15 al mes. Se rechaza cualquier solicitud con una prima menor (puede variar por estado).",
+  "src": "Guía Enfermedades graves, Sección 7, pág. 32"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "día del giro bancario",
+   "qué día se cobra",
+   "cuenta de ahorros o cheques",
+   "formulario CI-747"
+  ],
+  "a": "El cliente escoge el día de cobro del mes, entre el 1 y el 28, en el formulario de transferencia electrónica CI-747. Si no escoge, se cobra el día en que la solicitud llega a la oficina central (si llega el 29, 30 o 31, se asigna el 1, 2 o 3).\n• Se puede cobrar de cuenta de cheques o de ahorros; indica el tipo de cuenta. Se recomienda un cheque anulado para evitar errores.",
+  "src": "Guía Enfermedades graves, Sección 7, pág. 32"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "qué documentos se le dejan al cliente",
+   "esquema de cobertura",
+   "formularios con la solicitud enfermedades graves"
+  ],
+  "a": "Al cliente se le deja: el esquema de cobertura (OC2144 o variación del estado) y el formulario de autorización médica firmado (MEDAUTH-FORM-PRE). También el aviso de privacidad (WNPRIV-FORM-APP).\n• Se envían, según el caso: C-NBT (todos), CI-747 si paga por giro bancario, WS-PREM-AUTH si es por nómina, REPLACESPECDIS si reemplaza otra póliza, recibo condicional si paga con cheque y CIC-1010 si es elegible para Medicare.",
+  "src": "Guía Enfermedades graves, Sección 6, pág. 30 · Sección 12, pág. 43"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "medicare se puede vender",
+   "cliente con medicare o medicaid",
+   "formulario CIC1010"
+  ],
+  "a": "Sí. Como la póliza paga sin importar otros seguros, se puede vender a personas elegibles para Medicare si firman la declaración de divulgación CIC1010 y se envía con la solicitud; sin ella no se procesa. Solo se requiere si el titular es elegible para Medicare.\n• Con Medicaid: la persona debe entender que Medicaid probablemente reducirá o eliminará sus beneficios de Washington National.",
+  "src": "Guía Enfermedades graves, Sección 1, pág. 5"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "cuándo se puede hacer un cambio a la póliza",
+   "subir o bajar de nivel",
+   "mejora reducción de cobertura"
+  ],
+  "a": "No se pueden pedir cambios en los primeros 30 días después de la fecha de vigencia.\n• Subir cobertura: nueva solicitud y prueba de asegurabilidad. Si tiene ROP/CV, solo en los primeros 3 años; sin ROP/CV no hay límite.\n• Bajar cobertura: con solicitud escrita del cliente. En pólizas familiares todos deben quedar en el mismo plan.\n• La cláusula de bienestar no se puede comprar después de emitida.",
+  "src": "Guía Enfermedades graves, Sección 8, pág. 33"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "restablecer póliza cancelada",
+   "reinstalar póliza vencida",
+   "reinstatement"
+  ],
+  "a": "Se puede restablecer hasta 180 días después del vencimiento; después de 180 días es venta nueva.\n• Requiere nueva solicitud y está sujeta a suscripción. Mantiene el mismo número de póliza.\n• No se pagan reclamaciones del tiempo sin cobertura y hay un período de espera de 10 días antes de usar beneficios.\n• Si se restablece dentro de 90 días, el agente original sigue cobrando la comisión completa.",
+  "src": "Guía Enfermedades graves, Sección 8, pág. 34"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "cliente quiere deshacer la cancelación",
+   "rescindir cancelación 30 días"
+  ],
+  "a": "Si el cliente cancela y dentro de los 30 días siguientes quiere seguir, puede rescindir la cancelación con una solicitud escrita firmada y fechada, o por teléfono (se le envía una carta pidiendo la prima). No necesita formulario de restablecimiento. Después de 30 días tiene que ir por restablecimiento.",
+  "src": "Guía Enfermedades graves, Sección 8, pág. 35"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "chargeback si cancela y saca otra póliza",
+   "120 días reemplazo comisión",
+   "reemplazo interno comisión"
+  ],
+  "a": "Si se cancela una póliza y se emitió otra del mismo tipo en los 120 días anteriores, se cobra el 100% de la comisión de la póliza de reemplazo y se revierte el 100% del crédito de producción. Estos cobros se procesan antes del día 15 de cada mes.\n• En reemplazos internos la comisión se reduce 50% y hay que enviar el formulario de reemplazo con carta de cancelación firmada.",
+  "src": "Guía Enfermedades graves, Sección 8, pág. 35 · Sección 10, págs. 40-41"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "cómo se calcula el adelanto de comisión",
+   "advance anticipo",
+   "fórmula del adelanto"
+  ],
+  "a": "Adelanto = prima modal x modo x tasa de comisión x tasa de adelanto. Ejemplo: $35 x 12 x 35% x 60% = $88.20.\n• El adelanto se recupera a medida que se gana la comisión. Si la póliza se cancela antes de recuperarse, el saldo se cobra de inmediato.\n• Comisión ganada = prima cobrada x tasa de comisión.",
+  "src": "Guía Enfermedades graves, Sección 10, pág. 41"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "cuándo pagan comisiones",
+   "pago mínimo de comisión",
+   "estado de cuenta de comisiones"
+  ],
+  "a": "Se pagan por EFT; el pago mínimo es $25 (si no llega, se acumula). El archivo se envía al banco cada lunes (excepto festivos). El estado de cuenta semanal sale en wnbizlink.com cada lunes antes de las 8 a. m. hora del este.\n• Se paga comisión en clientes de 18 a 75 años a la fecha de vigencia.",
+  "src": "Guía Enfermedades graves, Sección 10, págs. 40-41"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "cómo presentar una reclamación enfermedades graves",
+   "formulario de reclamo cáncer",
+   "dónde se envían los claims",
+   "como hago un reclamo de cancer",
+   "como reclamar enfermedades graves"
+  ],
+  "a": "Se usa el formulario CLM-FORM-CAN, CLM-FORM-CRIT o CLM-FORM-HRT (en wnbizlink.com), firmado por el titular y el médico, con facturas detalladas, fecha del primer diagnóstico y datos del proveedor.\n• Envío: Claim Processing, Washington National, P.O. Box 2024, Carmel, IN 46082-2024; fax (317) 208-8656; o en My.washingtonnational.com.\n• Se pagan al recibir el formulario completo y toda la documentación.",
+  "src": "Guía Enfermedades graves, Sección 9, pág. 36"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "qué es la revisión refutable",
+   "contestable 2 años",
+   "investigan el reclamo"
+  ],
+  "a": "Es la revisión que hace la compañía de las respuestas de la solicitud cuando hay un reclamo dentro del período refutable, que normalmente son los primeros 2 años de la póliza. Aplica a todas las pólizas menos las de emisión garantizada. Cerca del 3% de los reclamos pasan por ella y algunas tardan 90 días o más.\n• Si hay declaración falsa en la póliza básica, se cancela y se devuelven las primas.",
+  "src": "Guía Enfermedades graves, Sección 9, págs. 37-38"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "cláusula de afecciones graves qué cubre",
+   "R2147 alzheimer parkinson ceguera"
+  ],
+  "a": "La cláusula R2147 paga suma global por: ceguera permanente 100%, sordera permanente 25%, amputación diabética arriba del tobillo 50%, lista de trasplante de órgano principal 50%, cirugía de trasplante 100%, coma de 14 días 100%, parálisis permanente 100%, Alzheimer 75%, insuficiencia renal terminal 100%, esclerosis múltiple 25%, Parkinson 25%, ELA 25%. Además $150 por día de hospitalización (30 días por internación).\n• No cubre coma inducido, trasplante de corazón ni amputación debajo del tobillo.",
+  "src": "Guía Enfermedades graves, Sección 3, págs. 14-15"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "cláusula adicional de cáncer R2145 qué paga",
+   "niveles de la cláusula de cáncer"
+  ],
+  "a": "La cláusula R2145 da beneficios adicionales por tratamiento de cáncer (no carcinoma in situ ni cáncer de piel), en 4 niveles: hospital/observación $150-$450 por día, UCI $150-$450 por día, cirugía hasta $2,500-$10,000, radioterapia/quimioterapia en centro médico $100-$350 por día, inmunoterapia/hormonal $100-$400 por mes, peluca $150-$400, trasplante de médula $2,500-$10,000, entre otros.\n• La R2145NSN es igual pero sin enfermería especializada.",
+  "src": "Guía Enfermedades graves, Sección 3, págs. 16-19"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "cláusula de ataque cardíaco R2146 qué paga",
+   "trasplante de corazón cláusula"
+  ],
+  "a": "La cláusula R2146 da beneficios adicionales por ataque cardíaco, accidente cerebrovascular o enfermedad cardíaca, en 4 niveles: hospital/observación y UCI $150-$450 por día, cirugía hasta $2,500-$10,000, oxígeno $100-$250, ambulancia, traslados, y trasplante de corazón $50,000-$150,000.\n• No cubre ataque o derrame que ocurra durante o por un procedimiento médico. Aplica la tabla de altura/peso.",
+  "src": "Guía Enfermedades graves, Sección 3, págs. 20-23"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "cláusula de UCI R2148",
+   "cuidados intensivos cláusula"
+  ],
+  "a": "La cláusula R2148 paga por internación en UCI (máximo 30 días por internación). Nivel 1/Nivel 2: titular y cónyuge $500/$750 por día; niños mayores de 1 año $750/$1,125; bebés $150/$225. UCI subaguda: $200/$300 adultos. Ambulancia $150 por viaje (2 por internación).\n• El beneficio baja 50% después de los 75 años. Edad de emisión 18 a 64.",
+  "src": "Guía Enfermedades graves, Sección 3, pág. 24 · Sección 2, pág. 7"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "cláusula de bienestar R2153",
+   "chequeo anual 50 dólares wellness"
+  ],
+  "a": "La cláusula de bienestar R2153 paga $50 por persona asegurada por 1 examen de bienestar al año (mamografía, Papanicolaou, colonoscopía, PSA, electrocardiograma, colesterol, glucosa, etc.), después de un período de espera de 30 días. Solo se puede agregar al emitir la póliza.",
+  "src": "Guía Enfermedades graves, Sección 3, pág. 25"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "devolución de prima ROP",
+   "return of premium",
+   "valor en efectivo cláusula CV"
+  ],
+  "a": "Solo una de estas dos se ofrece por estado.\n• ROP (R2154), edad 18 a 75: devuelve las primas pagadas menos reclamos al final del período (20 años si empieza de 18 a 55; hasta el aniversario después de los 75 si empieza de 56 a 65; 10 años si empieza a los 66 o más, y en ese caso devuelve la mitad).\n• CV (R2155): período de 25 años; al vencer devuelve primas menos reclamos; desde el año 6 tiene valor de rescate parcial.\n• No se puede poner ROP/CV si la prima se paga antes de impuestos (Sección 125) o si el empleador paga parte.",
+  "src": "Guía Enfermedades graves, Sección 3, pág. 26 · Sección 8, pág. 33"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "el agente puede comprar la póliza",
+   "póliza para el agente",
+   "el agente puede comprarse la poliza",
+   "puedo comprarme una poliza para mi",
+   "agente asegurarse a si mismo"
+  ],
+  "a": "Sí, los representantes nuevos o activos pueden comprarla con los requisitos normales de suscripción. La prima no se puede descontar de las comisiones: se paga por giro bancario o facturación semestral o anual.",
+  "src": "Guía Enfermedades graves, Sección 1, pág. 6"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "si el titular muere el cónyuge puede seguir",
+   "continuación de la póliza",
+   "si se muere el titular que pasa con la esposa",
+   "fallece el titular esposo esposa conyuge sigue cubierto"
+  ],
+  "a": "Sí. Si el titular fallece y se paga la suma global, el cónyuge asegurado puede continuar el seguro enviando una solicitud por escrito y la prima dentro de 60 días después del fallecimiento.\n• Si la cobertura termina por divorcio o porque un hijo se casa o cumple 26, puede convertirse a una póliza propia sin pruebas de salud, pidiéndolo por escrito dentro de 31 días.",
+  "src": "Guía Enfermedades graves, Sección 8, págs. 33-34"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "si cambia de trabajo sigue la póliza",
+   "portabilidad"
+  ],
+  "a": "Sí, la póliza se puede continuar si el titular cambia de empleo, se jubila o deja el grupo. Washington National le factura directo semestral o anualmente, o puede poner giro bancario mensual.",
+  "src": "Guía Enfermedades graves, Sección 7, pág. 32"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "puedo hacer mi propio anuncio o post en redes",
+   "publicidad aprobación",
+   "puedo hacer un anuncio en facebook de la poliza",
+   "anuncio facebook instagram tiktok",
+   "publicar la poliza en redes sociales"
+  ],
+  "a": "No sin aprobación. No puedes publicar ni usar ningún material de las pólizas (incluye redes sociales, volantes, sitios web, tarjetas) sin aprobación por escrito de la oficina central. Se envía a WNmaterialsreview@WashingtonNational.com. No hacerlo puede causar la rescisión del contrato.",
+  "src": "Guía Enfermedades graves, Sección 11, pág. 42"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "entregar la póliza en mano",
+   "recibo de entrega correo al agente"
+  ],
+  "a": "Sí, si en la aplicación se marca \"Correo al agente\", el paquete llega al agente y el cliente debe firmar el recibo de entrega. Si no se marca, la póliza se envía directo al cliente.",
+  "src": "Guía Enfermedades graves, Sección 6, pág. 31"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "período de espera hospital",
+   "cuántos días de espera indemnización hospitalaria",
+   "accidente tiene espera en hospital"
+  ],
+  "a": "Tiene un período de espera de 30 días para enfermedades (en la mayoría de los estados), que empieza en la fecha de vigencia. Los accidentes cubiertos NO tienen período de espera.\n• Si una enfermedad se diagnostica, trata o da síntomas en esos primeros 30 días, no se pagan beneficios por ella durante los primeros 12 meses; solo se cubre la atención que empiece después de 12 meses.\n• En ese caso el cliente puede anular la póliza desde su fecha de vigencia y recibir el reembolso total de las primas.",
+  "src": "Guía Hospital, Sección 3, págs. 16 y 18 · Sección 5, pág. 27"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "preexistente hospital",
+   "afección preexistente indemnización hospitalaria"
+  ],
+  "a": "Afección preexistente es una condición con síntomas que harían buscar diagnóstico o tratamiento, o por la que un médico recomendó o dio tratamiento o recetó medicamentos, en los 12 meses antes de la fecha de vigencia. Puede existir sin diagnóstico.\n• No se pagan beneficios por una afección preexistente durante los primeros 12 meses de cobertura de esa persona.",
+  "src": "Guía Hospital, Sección 3, págs. 16 y 18"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "edades de emisión hospital",
+   "hasta qué edad se vende hospital",
+   "edad máxima indemnización hospitalaria",
+   "hasta que edad puedo vender hospital",
+   "vender hospital a alguien de 80 años",
+   "persona mayor hospital"
+  ],
+  "a": "Titular y cónyuge: de 18 a 85 años (póliza base y cláusulas). La cláusula ROP/CV: de 18 a 75 años. Hijos: desde el nacimiento hasta los 26 años (puede variar por estado).\n• Si el titular tiene 85 o menos pero el cónyuge tiene más de 85, el cónyuge no puede cubrirse; el titular compra Individual o Individual + hijos.",
+  "src": "Guía Hospital, Sección 4, pág. 20 · Sección 6, pág. 29"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "hospital paga observación",
+   "unidad de observación cubre",
+   "sala de observación",
+   "la poliza de hospital paga si lo dejan en observacion",
+   "lo dejan en observacion paga"
+  ],
+  "a": "Sí. La póliza base paga cuando la persona ingresa a una unidad de observación o es hospitalizada, por accidente, enfermedad o enfermedad mental cubierta.\n• Suma global por hospitalización: se paga el primer día si la observación sigue sin interrupción de un día calendario al siguiente, o si es hospitalizada 24 horas o más. Limitada a 1 día por año calendario por persona; se restablece cada 1 de enero.\n• Hospitalización diaria/observación: $100 por día, hasta 365 días por período de hospitalización.",
+  "src": "Guía Hospital, Sección 3, págs. 9-10"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "montos suma global hospital",
+   "cuánto paga la póliza de hospital",
+   "opciones de suma global",
+   "cuanto paga el hospital por dia",
+   "cuanto paga hospital diario"
+  ],
+  "a": "Consumidor (individual): suma global por hospitalización de $1,000 a $10,000 (en miles: 1, 2, 3 ... 10), escogida en la solicitud. Lugar de trabajo: $1,000, $2,000, $3,000, $4,000 o $5,000 ($4,000 y $5,000 con emisión simplificada).\n• Además paga $100 por día de hospitalización u observación, hasta 365 días.\n• Incluye exención de prima.",
+  "src": "Guía Hospital, Sección 3, págs. 9-10"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "exención de prima hospital",
+   "no paga prima si está hospitalizado",
+   "waiver of premium"
+  ],
+  "a": "Sí. Si el titular está hospitalizado más de 30 días seguidos, desde el día 31 no paga primas de la póliza ni de las cláusulas. Termina al salir del hospital o a los 12 meses de hospitalización continua, lo que pase primero.",
+  "src": "Guía Hospital, Sección 3, págs. 9-10"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "cubre enfermedad mental hospital",
+   "salud mental depresión",
+   "adicciones drogas alcohol"
+  ],
+  "a": "Sí, la enfermedad cubierta incluye enfermedad mental (trastornos clasificados como mentales en el ICD o el DSM).\n• No incluye abuso de sustancias, adicciones, dependencia de sustancias ni trastornos inducidos por abuso de sustancias.",
+  "src": "Guía Hospital, Sección 1, pág. 5 · Sección 3, pág. 18"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "exclusiones hospital",
+   "qué no cubre indemnización hospitalaria",
+   "limitaciones"
+  ],
+  "a": "No paga por: cirugía estética o electiva, dental o de la vista de rutina (salvo por accidente), aviación, actividades peligrosas (paracaídas, motocross, buceo, rodeo, etc.), actos ilegales, intoxicación, drogas ilegales, fármacos no recetados, inhalación voluntaria, carreras, lesiones autoinfligidas, abuso de sustancias, suicidio, deportes profesionales, estar a más de 40 millas fuera de EE. UU., Canadá, Puerto Rico y algunas islas, y guerra/servicio militar.\n• Las exclusiones varían por estado.",
+  "src": "Guía Hospital, Sección 3, págs. 15-16"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "cliente con HSA puede comprar hospital",
+   "cuenta de ahorro para la salud",
+   "compatible con HSA"
+  ],
+  "a": "Sí, pero solo el plan básico y la cláusula de hospitalización diaria, que son compatibles con HSA.\n• Si el solicitante o su cónyuge tienen HSA, NO se pueden ofrecer: consultorio médico y diagnóstico, beneficios complementarios ni ROP/CV.\n• Si nadie tiene HSA, se pueden ofrecer todas las cláusulas. Las preguntas de impuestos van a su asesor fiscal.",
+  "src": "Guía Hospital, Sección 2, pág. 7 · Sección 3, pág. 8"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "cláusula consultorio médico y diagnóstico",
+   "visita al doctor telemedicina",
+   "laboratorio radiografía hospital"
+  ],
+  "a": "Paga: visita al consultorio (incluye telemedicina y examen de rutina) $25 por día; laboratorio y radiografías $50 por día; imágenes (TAC, resonancia, EEG, etc.) $100 por día; diagnóstico (colonoscopia, endoscopia, etc.) $100 por día.\n• Cada uno limitado a 3 días por persona al año (máximo 6 días al año en pólizas con más de una persona).\n• No disponible si hay HSA.",
+  "src": "Guía Hospital, Sección 3, pág. 11"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "cláusula beneficios complementarios",
+   "UCI sala de emergencias ambulancia cirugía hospital"
+  ],
+  "a": "Agrega: cirugía de $100 a $1,000; UCI $100 por día (hasta 30 días); rehabilitación $100 por día (15 días por hospitalización, 30 al año); sala de emergencias o urgencias $100 por día (2 días al año; por accidente dentro de 72 horas); ambulancia terrestre $200 y aérea $2,000 (3 viajes por persona, 6 por póliza al año).\n• Requiere emisión simplificada y no está disponible si hay HSA.",
+  "src": "Guía Hospital, Sección 3, pág. 12"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "cláusula hospitalización diaria niveles",
+   "beneficio diario adicional"
+  ],
+  "a": "Se paga además de los $100 diarios de la base, por hospitalización u observación, hasta 365 días: Nivel 1 $100, Nivel 2 $200, Nivel 3 $300, Nivel 4 $400 por día. Niveles 3 y 4 solo en el plan del consumidor. Es compatible con HSA y requiere emisión simplificada.",
+  "src": "Guía Hospital, Sección 3, pág. 13"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "devolución de prima hospital ROP",
+   "valor en efectivo hospital CV tabla"
+  ],
+  "a": "ROP (R2161): devuelve primas menos reclamos al final del período: 20 años si empieza a los 55 o menos; hasta el aniversario después de los 75 si empieza de 56 a 65; 10 años si empieza a los 66 o más (devuelve la mitad).\n• CV (R2162), en estados sin ROP: cada 25 años devuelve primas menos reclamos; desde el año 6 hay valor parcial (año 6: 5%, 10: 18%, 15: 34%, 20: 58%, 25: 100%).\n• No disponible con HSA, plan 125 o si el empleador paga la prima. Edad 18 a 75.",
+  "src": "Guía Hospital, Sección 3, págs. 13-14 · Sección 6, pág. 30"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "preguntas de salud hospital",
+   "emisión simplificada hospital cuántas preguntas",
+   "emisión garantizada hospital",
+   "cuales son las preguntas de salud de hospital",
+   "que condiciones no califican para hospital",
+   "enfermedades que no aceptan en hospital"
+  ],
+  "a": "En venta individual es emisión simplificada con 8 preguntas de salud de SÍ o NO. Si contesta SÍ a cualquiera, esa persona no es elegible (las demás personas de la solicitud sí pueden entrar):\n1. VIH, SIDA o ARC en los últimos 10 años.\n2. En los últimos 5 años: ataque isquémico transitorio (TIA), derrame cerebral, cualquier cáncer (excepto cáncer de piel no melanoma o de seno), o trasplante de órgano o médula ósea.\n3. Cáncer de seno en los últimos 2 años.\n4. En los últimos 3 años: EPOC, bronquitis crónica, enfisema, fibrosis pulmonar o quística; angina, enfermedad coronaria, infarto, angioplastia o stent, bypass; cardiomiopatía, insuficiencia cardíaca, marcapasos, desfibrilador, fibrilación auricular, defecto cardíaco congénito no corregido, enfermedad vascular periférica; anemia falciforme, lupus, artritis psoriásica; esclerosis múltiple, distrofia muscular; Parkinson, demencia, Alzheimer; epilepsia o convulsiones; bipolar, esquizofrenia u otro trastorno psicótico, o trastorno mental con antipsicóticos u hospitalización; diabetes antes de los 40 años (no la del embarazo), diabetes con insulina, complicaciones de diabetes con hospitalización o amputación; Crohn, colitis o proctitis ulcerosa, pancreatitis, enfermedad del hígado o de los riñones; abuso de drogas, alcohol u otras sustancias.\n5. Estar internado en hospital u hogar de ancianos, o que el médico lo haya recomendado.\n6. Estar embarazada, esperar un bebé o estar en tratamiento de fertilidad.\n7. En los últimos 12 meses, un procedimiento o cirugía (no cosmética) recomendado o planeado que no se ha hecho.\n8. En los últimos 12 meses, cirugía, tratamiento, consulta o exámenes aconsejados que no se han completado, o resultados pendientes.\n• La emisión garantizada (GI) NO existe en venta individual; solo en lugar de trabajo, sindicatos o asociaciones con la participación mínima. Si es conversión garantizada no se contestan.",
+  "src": "Aplicación de Hospital H4-APP-FL-DIR (01/26), Sección IV, traducida"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "peso y estatura hospital",
+   "tabla altura peso indemnización hospitalaria"
+  ],
+  "a": "Sí, con emisión simplificada el titular y el cónyuge deben cumplir la tabla unisex (mínimo y máximo en libras). Ejemplos: 5'0\" de 82 a 194; 5'4\" de 93 a 221; 5'6\" de 99 a 235; 5'8\" de 105 a 249; 5'10\" de 112 a 264; 6'0\" de 118 a 279.",
+  "src": "Guía Hospital, Sección 4, pág. 23"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "cuántas pólizas de hospital puede tener",
+   "límite diario 1100",
+   "máximo de beneficios hospital"
+  ],
+  "a": "Una persona puede tener una sola póliza de este seguro (WNIC2158), aunque sí puede tenerla junto con otra póliza de hospital como Hospital Assure.\n• Límites: no más de $1,100 por día en beneficios de hospital de todas las fuentes, $1,500 por día en UCI, y no más de $110,000 en suma global de todas las fuentes de WNIC.\n• En pólizas familiares todos deben tener la misma cobertura y niveles.",
+  "src": "Guía Hospital, Sección 4, pág. 20"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "quién se puede asegurar hospital",
+   "hijos hasta qué edad hospital",
+   "agregar recién nacido"
+  ],
+  "a": "Opciones: Individual, Individual + hijos, Individual + cónyuge y Familiar. Todos los hijos deben aparecer en la solicitud.\n• Hijos: naturales, hijastros, adoptados, de crianza o por tutela (incluye nietos), solteros, dependientes y menores de 26.\n• Hijo con discapacidad antes de los 26 puede seguir cubierto si se prueba dentro de 31 días.\n• Recién nacido: cubierto desde que nace; hay que avisar por escrito con nombre y fecha de nacimiento dentro de 31 días.",
+  "src": "Guía Hospital, Sección 4, pág. 19"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "medicare hospital formulario N2082",
+   "vender hospital a persona con medicare"
+  ],
+  "a": "Sí se puede, porque paga sin importar otros seguros. El titular elegible para Medicare debe firmar la declaración de divulgación N2082 y enviarla con la solicitud; sin ella no se procesa. No se necesita si solo el cónyuge o un hijo es elegible.\n• Con Medicaid, el cliente debe entender que Medicaid probablemente reducirá o eliminará sus beneficios de Washington National.",
+  "src": "Guía Hospital, Sección 4, pág. 21"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "fecha de vigencia hospital",
+   "cuándo empieza la póliza de hospital"
+  ],
+  "a": "Individual: la fecha en que la solicitud llega a la oficina central, salvo que se pida otra; nunca antes. Lugar de trabajo: el día 1 del mes (si llega hasta el 15, el 1 del mes siguiente; si llega después del 15, el 1 del mes subsiguiente). El período de espera empieza en esa fecha de vigencia.",
+  "src": "Guía Hospital, Sección 5, pág. 27"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "por qué devuelven la solicitud",
+   "errores frecuentes en la solicitud de hospital"
+  ],
+  "a": "La solicitud se devuelve al agente por: solicitud incorrecta, prima incorrecta, sin fecha, firma faltante o incorrecta, falta edad/fecha de nacimiento o Seguro Social del solicitante o del cónyuge, preguntas de salud o de reemplazo sin contestar, agente sin licencia en ese estado, casillas sin marcar, cambios sin iniciales del cliente o datos faltantes en el CI-747. La póliza no se emite hasta que se corrija.",
+  "src": "Guía Hospital, Sección 5, pág. 28"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "prima mínima hospital",
+   "día de cobro giro bancario hospital"
+  ],
+  "a": "La prima mínima es $15 al mes. El cliente escoge el día de cobro entre el 1 y el 28 en el formulario CI-747; si no escoge, se cobra el día en que llega la solicitud (29, 30 y 31 pasan al 1, 2 y 3). Puede ser cuenta corriente o de ahorros.",
+  "src": "Guía Hospital, Sección 6, pág. 29"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "subir de categoría hospital",
+   "agregar cónyuge o hijo después",
+   "mejora de categoría hospital"
+  ],
+  "a": "Mejoras permitidas: subir la suma global, agregar cláusulas, agregar ROP o CV, o agregar cónyuge o hijos. Requiere nueva solicitud (AP2164 consumidor, AP2163 lugar de trabajo) con número de póliza; entra en vigor el siguiente aniversario mensual y se conserva el mismo número.\n• Bajar de categoría: con carta firmada del titular o solicitud.\n• No se permiten conversiones en esta póliza.",
+  "src": "Guía Hospital, Sección 7, págs. 31-32"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "reemplazo interno hospital comisión",
+   "cambiar póliza vieja de hospital por la nueva"
+  ],
+  "a": "Si se emite la nueva póliza de hospital y luego se cancela la póliza de hospital anterior, NO se pagan comisiones por la nueva y se recupera cualquier anticipo ya pagado. El cliente pasa de nuevo por el período de espera de 30 días, porque no hay continuidad de cobertura.\n• Si es reemplazo, la comisión se reduce 50%; y si se cancela una póliza con otra del mismo tipo emitida en los 120 días anteriores, se cobra el 100% de la comisión.",
+  "src": "Guía Hospital, Sección 7, pág. 32 · Sección 9, pág. 38"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "restablecer póliza de hospital",
+   "reinstalación hospital comisión"
+  ],
+  "a": "Se puede restablecer hasta 180 días después del vencimiento, con nueva solicitud y suscripción, con el mismo número de póliza. Hay período de espera de 10 días y no se pagan reclamos del tiempo sin cobertura.\n• Hasta 90 días: el agente original sigue cobrando. De 90 a 180 días: cobra el agente que hace el restablecimiento.\n• Si el cliente quiere deshacer una cancelación dentro de 30 días, basta una solicitud escrita o una llamada.",
+  "src": "Guía Hospital, Sección 7, págs. 32-33 · Sección 9, pág. 38"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "anticipo de comisión hospital fórmula",
+   "adelanto hospital"
+  ],
+  "a": "Anticipo = prima anual x tasa de comisión x tasa de anticipo. Ejemplo: $420 x 35% x 60% = $88.20. Si la póliza termina antes de recuperar el anticipo, el saldo se cobra de inmediato.\n• Pago por EFT, mínimo $25, cada lunes. Estado de cuenta en WNbizlink.com los lunes a las 8 a. m. hora del este.",
+  "src": "Guía Hospital, Sección 9, págs. 38-39"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "reclamación hospital dónde se envía",
+   "claim hospital teléfono",
+   "como hago un reclamo de hospital",
+   "como reclamar hospital"
+  ],
+  "a": "Formulario de reclamación según el diagnóstico (en WNbizlink.com o WashingtonNational.com), firmado por el titular y el médico, con facturas. Se envía a Washington National, Attn: Claims Office, Supplemental Health, P.O. Box 2024, Carmel, IN 46082-2024, o en línea en My.washingtonnational.com. Teléfono para titulares: (800) 541-2254.",
+  "src": "Guía Hospital, Sección 11, pág. 42"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "es un seguro de salud",
+   "aviso al consumidor indemnización fija",
+   "reemplaza el seguro médico"
+  ],
+  "a": "No. Es una póliza de indemnización fija, NO un seguro de salud integral, y no lo sustituye. Paga montos fijos que no dependen de la factura médica. Este aviso al consumidor es obligatorio por regulación federal de 2024 y el agente debe revisarlo con el cliente.",
+  "src": "Guía Hospital, Sección 10, págs. 36-37"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "documentos que se dejan al cliente hospital",
+   "formularios hospital"
+  ],
+  "a": "Al cliente se le deja la descripción de cobertura (OC2158 o variación según plan y estado), el formulario de autorización médica firmado (MEDAUTH-FORM-PRE) y el aviso de privacidad.\n• Se envían según el caso: C-NBT, CI-747 (giro bancario), WS-PREM-AUTH (nómina), aviso de reemplazo, recibo condicional (si paga con cheque) y N2082 (Medicare).",
+  "src": "Guía Hospital, Sección 8, pág. 35 · Sección 12, pág. 45"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "readmisión 30 días mismo problema",
+   "período de hospitalización"
+  ],
+  "a": "Si la persona vuelve a ser hospitalizada o admitida en observación dentro de 30 días por el mismo accidente o enfermedad, cuenta como continuación de la misma hospitalización. Si es después de 30 días, es un nuevo período de hospitalización. Hospitalización significa mínimo 24 horas consecutivas como paciente internado.",
+  "src": "Guía Hospital, Sección 3, págs. 16 y 18"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "hospital es renovable",
+   "renovación garantizada"
+  ],
+  "a": "Sí, tiene renovación garantizada de por vida mientras el cliente pague las primas a tiempo.",
+  "src": "Guía Hospital, Sección 1, pág. 5"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "accidente tiene período de espera",
+   "cuándo empieza a cubrir accidente"
+  ],
+  "a": "La póliza base de accidente NO tiene período de espera: los beneficios están disponibles desde la fecha de vigencia.\n• Solo la cláusula de discapacidad por enfermedad tiene período de eliminación de 7 o 14 días, y la cláusula de examen de bienestar tiene espera de 30 días.",
+  "src": "Guía Accidente, Sección 2, pág. 10"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "accidente preguntas de salud",
+   "accidente preexistente",
+   "se puede vender accidente a alguien enfermo"
+  ],
+  "a": "La póliza base de accidente no tiene preguntas de salud y no tiene limitación por afecciones preexistentes. Es renovable de por vida mientras se paguen las primas.\n• Solo las cláusulas de discapacidad (fuera del trabajo, 24 horas y por enfermedad) piden preguntas de salud; la de discapacidad por enfermedad sí tiene limitación de preexistentes. Si contesta \"sí\" a esas preguntas, igual se puede emitir la póliza de accidente.",
+  "src": "Guía Accidente, Sección 4, págs. 24 y 27"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "edades de emisión accidente",
+   "hasta qué edad se vende accidente",
+   "edad máxima accidente",
+   "hasta que edad puedo vender accidente",
+   "edad limite accidente",
+   "a que edad ya no califica accidente"
+  ],
+  "a": "Póliza base y la mayoría de las cláusulas: de 18 a 75 años (titular y cónyuge). Cláusulas de discapacidad (solo lugar de trabajo): de 18 a 69 años. Hijos: hasta los 26 años.\n• Se paga comisión por clientes de 18 a 75 años a la fecha de vigencia.",
+  "src": "Guía Accidente, Sección 2, pág. 10 · Sección 4, pág. 25 · Sección 10, pág. 39"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "accidente cubre lesiones en el trabajo",
+   "accidente en el trabajo o fuera",
+   "24 horas accidente",
+   "paga si se cae en la casa",
+   "se cae en la casa accidente",
+   "accidente en la casa cubre",
+   "resbala y se golpea"
+  ],
+  "a": "Sí. El folleto dice que el seguro contra accidentes da beneficios por las lesiones accidentales más frecuentes, independientemente de que sucedan en el trabajo o fuera de allí.\n• Las únicas diferencias trabajo/fuera del trabajo son en las cláusulas opcionales de discapacidad: R2131 (solo accidentes fuera del trabajo) y R2132 (cobertura las 24 horas).",
+  "src": "Folleto Seguro contra accidentes, pág. 1 · Guía Accidente, Sección 3, pág. 21"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "qué es una lesión accidental",
+   "picadura de abeja cubre",
+   "esfuerzo repetitivo"
+  ],
+  "a": "Es una lesión causada por un evento imprevisto, inesperado y súbito, y la lesión tiene que estar relacionada con ese evento. Las dos respuestas deben ser \"sí\".\n• Ejemplo que NO cubre: dolor de codo al día siguiente de jugar pelota (esfuerzo repetitivo). Ejemplo que SÍ: se cae un sofá sobre el pie.\n• Las reacciones alérgicas (picadura de abeja, araña, mosquito) por lo general no son accidentales.",
+  "src": "Guía Accidente, Descripción general, págs. 6-7"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "niveles de accidente hospitalización",
+   "cuánto paga accidente hospital",
+   "beneficios por accidente nivel 1 2 3 4"
+  ],
+  "a": "Por nivel (1/2/3/4): suma global por hospitalización $500/$1,000/$1,500/$2,000 (1 día por accidente); hospitalización u observación $250/$500/$750/$1,000 por día (si ingresa dentro de 30 días del accidente, hasta 365 días); UCI suma global $500 a $2,000 y $250 a $1,000 por día (hasta 15 días).\n• Las primas dependen del nivel escogido; el Nivel 4 tiene los montos más altos.",
+  "src": "Guía Accidente, Sección 2, pág. 10"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "sala de emergencias accidente",
+   "ambulancia accidente",
+   "72 horas"
+  ],
+  "a": "Sala de emergencias: adulto $100/$200/$300/$300 y niño $50/$100/$150/$150 (Niveles 1 a 4), por un servicio específico dentro de 72 horas del accidente; 1 vez por accidente y 2 por año.\n• Ambulancia (dentro de 72 horas, 1 vez por accidente): terrestre $200/$300/$400/$500; aérea $1,000/$1,500/$2,000/$2,500.",
+  "src": "Guía Accidente, Sección 2, pág. 11"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "cuánto paga una fractura",
+   "fractura de pierna brazo cadera",
+   "luxación dislocación"
+  ],
+  "a": "Ejemplos de fractura (Nivel 1/2/3/4): cadera o fémur $2,400/$3,200/$4,000/$4,800; pierna $1,500/$2,000/$2,500/$3,000; pie, tobillo o rótula y antebrazo o mano $1,200/$1,600/$2,000/$2,400; costilla, dedo o nariz $200/$250/$300/$350.\n• Si la fractura o luxación requiere incisión quirúrgica, se paga 50% adicional. Varias fracturas: máximo 200% de la fractura mayor.\n• Debe diagnosticarla y tratarla un médico dentro de 90 días del accidente.",
+  "src": "Guía Accidente, Sección 2, págs. 13 y 15"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "laceración puntos suturas",
+   "quemaduras accidente",
+   "conmoción coma"
+  ],
+  "a": "Laceración con suturas (Nivel 1 a 4): hasta 2\" $75-$150; de 2\" a 5\" $150-$300; más de 5\" $300-$600 (tratada dentro de 72 horas).\n• Quemadura de 2.º o 3.er grado $900-$1,800 (primer grado no se paga); injertos de piel 50% adicional.\n• Conmoción cerebral $100; coma $10,000 (1 por accidente, 2 por año).",
+  "src": "Guía Accidente, Sección 2, págs. 13-15"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "muerte accidental cuánto paga",
+   "AD&D",
+   "desmembramiento"
+  ],
+  "a": "Muerte accidental titular/cónyuge (Nivel 1/2/3/4): transporte común $100,000/$150,000/$200,000/$250,000; vehículo motorizado o peatón $75,000/$150,000/$200,000/$250,000; otro tipo (ej. motocicleta) $50,000/$75,000/$100,000/$125,000. Hijos: 25% de esos montos.\n• Desmembramiento: debe ocurrir dentro de 365 días del accidente; lo pagado por desmembramiento se descuenta de la muerte accidental si muere por el mismo accidente.",
+  "src": "Guía Accidente, Sección 2, pág. 16"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "exclusiones accidente",
+   "qué no cubre accidente",
+   "motocicleta deporte"
+  ],
+  "a": "No paga por: cirugía estética o electiva, dental o de la vista de rutina (salvo por accidente), aviación, actividades peligrosas (paracaídas, motocross, buceo, rodeo, escalada, etc.), actos ilegales, intoxicación, drogas, inhalación, trastorno mental sin origen orgánico, carreras, lesiones autoinfligidas, enfermedad o infección (salvo por una laceración cubierta), abuso de sustancias, suicidio, deportes profesionales, accidentes a más de 40 millas fuera de EE. UU., Canadá, México, Puerto Rico y algunas islas, y guerra/servicio militar.",
+  "src": "Guía Accidente, Sección 2, pág. 17"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "cuántas pólizas de accidente puede tener",
+   "ya tiene accidente de washington national",
+   "límite hospitalización accidente"
+  ],
+  "a": "Una persona no puede tener más de una póliza de este seguro de accidente (A4). Si ya tiene otra póliza de accidente de Washington National, solo puede comprar la base de Nivel 1 o 2 (no 3 ni 4) y solo cláusulas que no tenga.\n• Hospitalización: máximo $1,000 por persona por día sumando todas las aseguradoras; UCI máximo $2,000 por día.",
+  "src": "Guía Accidente, Sección 4, pág. 24"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "prima mínima accidente",
+   "cómo se paga accidente",
+   "facturación accidente"
+  ],
+  "a": "No hay prima mínima en el seguro de accidente. Se puede pagar por deducción de nómina, giro bancario mensual o factura directa semestral o anual. Las tarifas por nivel son iguales en venta individual y en lugar de trabajo.\n• Giro bancario: formulario CI-747, cliente escoge día de cobro del 1 al 28.",
+  "src": "Guía Accidente, Sección 7, pág. 30"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "fecha de vigencia accidente",
+   "cuándo empieza la póliza de accidente"
+  ],
+  "a": "Individual: la fecha en que la solicitud llega a la oficina central, salvo que se pida otra; nunca antes. Lugar de trabajo: día 1 del mes (si llega del 1 al 15, el 1 del mes siguiente; si llega del 16 al 30, el 1 del mes subsiguiente).",
+  "src": "Guía Accidente, Sección 5, pág. 28"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "cláusula consultorio médico accidente R2134",
+   "visita médico 200 dólares"
+  ],
+  "a": "La cláusula R2134 paga $200 adicionales si la visita al médico es el único beneficio que paga la póliza (por ejemplo esguince o diente roto), o $50 adicionales si se pagan otros beneficios. Incluye telemedicina. Límite: 1 visita por accidente y 2 por año por persona. Solo paga si se paga la visita al consultorio de la póliza base.",
+  "src": "Guía Accidente, Sección 3, pág. 18"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "cláusula seguridad pública herida de bala",
+   "policía bombero"
+  ],
+  "a": "La cláusula R2135 es solo para bomberos, paramédicos, técnicos de emergencias, oficiales de libertad condicional, penitenciarios y de seguridad pública. Paga $5,000 por herida de bala de arma convencional en cumplimiento del deber, tratada en hospital dentro de 24 horas. Solo cubre al titular.",
+  "src": "Guía Accidente, Sección 3, pág. 21"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "discapacidad accidente cláusula",
+   "incapacidad por accidente ingreso mensual",
+   "discapacidad por enfermedad"
+  ],
+  "a": "Las cláusulas de discapacidad (fuera del trabajo R2131 o 24 horas R2132, y por enfermedad) solo se venden por deducción de nómina en el lugar de trabajo, de 18 a 69 años, con 90 días de empleo y al menos 18 horas por semana. No para empleados 1099 ni grupos prohibidos. Requieren preguntas de salud y terminan a los 72 años.\n• Pagan por mes hasta 12 meses. El monto depende del ingreso (máximo $3,000 al mes con ingreso de $4,500 o más; total de todas las fuentes no puede pasar 66-2/3% del ingreso).\n• Los agentes no pueden comprar cláusulas de discapacidad.",
+  "src": "Guía Accidente, Sección 3, pág. 21 · Sección 4, págs. 24-27 · Sección 1, pág. 9"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "devolución de prima accidente ROP",
+   "valor en efectivo accidente"
+  ],
+  "a": "Solo una se ofrece por estado. ROP (R2137): devuelve primas menos reclamos al final del período (20 años si empieza de 18 a 55; hasta el aniversario después de los 75 si empieza de 56 a 65; 10 años si empieza a los 66 o más, y devuelve la mitad). CV (R2138): período de 25 años, con rescate parcial desde el año 6.\n• No se puede si la prima se paga antes de impuestos (Sección 125) o si el empleador paga parte. Con ROP/CV solo se puede subir de nivel en los primeros 3 años.",
+  "src": "Guía Accidente, Sección 3, pág. 20 · Sección 7, pág. 30 · Sección 8, pág. 31"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "subir de nivel accidente",
+   "cambiar nivel accidente",
+   "bajar de nivel accidente"
+  ],
+  "a": "No se pueden pedir cambios en los primeros 30 días. Para subir de nivel o agregar cláusulas o familiares: nueva solicitud (AP2140 individual o AP2139 lugar de trabajo) con el número de póliza y C-NBT; entra en vigor el siguiente aniversario mensual. Si tiene ROP/CV, solo en los primeros 3 años.\n• Bajar de nivel: carta firmada del titular (no por One Source). En pólizas familiares todos cambian igual.",
+  "src": "Guía Accidente, Sección 8, págs. 31-32"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "restablecer póliza de accidente",
+   "reinstalación accidente"
+  ],
+  "a": "Se puede restablecer hasta 180 días después del vencimiento, sujeto a suscripción. Solo cubre accidentes que ocurran 10 días o más después del restablecimiento. Hasta 90 días el agente original conserva la comisión; de 90 a 180 días cobra el agente que restablece. Con valor en efectivo cobrado no se puede restablecer.",
+  "src": "Guía Accidente, Sección 8, págs. 33-34"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "reclamación accidente formulario",
+   "claim accidente dónde se envía",
+   "como hago un reclamo de accidente",
+   "como reclamar accidente",
+   "someter claim de accidente"
+  ],
+  "a": "Formulario CLM-FORM-ACC (en wnbizlink.com), firmado por el titular y el médico, con fecha y descripción del accidente, datos del proveedor y facturas detalladas. Enviar a Claim Processing, Washington National, P.O. Box 2024, Carmel, IN 46082-2024; fax (317) 208-8656; o en My.washingtonnational.com. Se paga al recibir todo completo.",
+  "src": "Guía Accidente, Sección 9, págs. 35-36"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "quién se puede asegurar accidente",
+   "familia accidente hijos"
+  ],
+  "a": "Opciones: Individual, Individual + cónyuge, Individual + hijo(s) y Familiar. Hijos solteros, dependientes y menores de 26 (naturales, hijastros, adoptados, de crianza o por tutela). Recién nacidos cubiertos desde que nacen; avisar por escrito dentro de 31 días.",
+  "src": "Guía Accidente, Sección 4, pág. 25"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "medicare accidente formulario CIC1023"
+  ],
+  "a": "Se puede vender a personas con Medicare si el titular firma la declaración de divulgación CIC1023 y se envía con la solicitud; si no, no se procesa. No hace falta si solo el cónyuge o un hijo es elegible.",
+  "src": "Guía Accidente, Sección 1, pág. 8"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "cancela y saca otra accidente 120 días",
+   "chargeback accidente reemplazo"
+  ],
+  "a": "Si se cancela una póliza y se emitió otra del mismo tipo en los 120 días anteriores, se reintegra el 100% de la comisión de la póliza de reemplazo y se revierte el 100% del crédito de producción (se procesa para el día 15 de cada mes). En reemplazos internos la comisión baja 50%.\n• El cliente puede deshacer una cancelación dentro de 30 días con solicitud escrita o por teléfono.",
+  "src": "Guía Accidente, Sección 8, págs. 33-34 · Sección 10, págs. 39-40"
+ },
+ {
+  "p": "gen",
+  "q": [
+   "mi cliente pesa libras y mide califica",
+   "tabla de peso y altura para calificar",
+   "cuanto puede pesar el cliente",
+   "sobrepeso califica"
+  ],
+  "a": "Depende del producto:\n• Hospital: el titular y el cónyuge deben estar dentro de la tabla unisex (peso mínimo y máximo en libras). Ejemplos: 5'0\" de 82 a 194; 5'4\" de 93 a 221; 5'6\" de 99 a 235; 5'8\" de 105 a 249; 5'10\" de 112 a 264; 6'0\" de 118 a 279.\n• Enfermedades graves (Active Care): solo hay límite de peso si se pide la cobertura de ataque cardíaco/derrame o la cláusula de corazón R2146. Máximo mujer/hombre: 5'0\" 193/205; 5'4\" 214/226; 5'6\" 223/239; 5'8\" 233/251; 5'10\" 249/267; 6'0\" 263/280.\n• Accidente: la póliza base no tiene preguntas de salud ni tabla de peso.\nEjemplo: 5'8\" y 260 libras no califica para Hospital (máximo 249) ni para la parte de corazón de Enfermedades graves (máximo 233 mujer / 251 hombre); sí puede tomar Accidente y Enfermedades graves sin la cobertura de corazón.",
+  "src": "Guía Hospital, Requisitos de altura y peso (unisex) · Guía Enfermedades graves, tabla de altura/peso, pág. 10 · Guía Accidente, Sección 2"
+ },
+ {
+  "p": "gen",
+  "q": [
+   "puedo poner el cobro el dia 30",
+   "dia de deduccion 29 30 31",
+   "que dia se puede poner el debito",
+   "escoger dia de pago del banco"
+  ],
+  "a": "El cliente escoge el día de deducción entre el 1 y el 28 de cada mes en el formulario de transferencia electrónica (CI-747). No se puede poner el 29, 30 o 31: las solicitudes recibidas esos días se asignan al día 1, 2 y 3 respectivamente. Si no se escoge día, se usa la fecha en que la oficina central recibe la solicitud.",
+  "src": "Guías Enfermedades graves, Indemnización hospitalaria y Accidente, sección Pagos de la prima (deducción automática, CI-747)"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "cubre accidentes de moto",
+   "motocicleta accidente cubre",
+   "accidente en motora"
+  ],
+  "a": "Sí. El accidente de motocicleta es un ejemplo de muerte accidental cubierta (\"otro tipo de muerte accidental\"), y las lesiones por accidente se cubren según la tabla de beneficios. Lo que NO se cubre es participar en carreras, espectáculos de acrobacia o pruebas de velocidad, o probar un vehículo en una pista o circuito de carreras.",
+  "src": "Guía Accidente, Sección 2: Especificaciones del producto, pág. 16 (nota 4) y Exclusiones (Carreras)"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "paga si le dan quimioterapia",
+   "quimioterapia radioterapia paga",
+   "tratamiento de cancer quimio"
+  ],
+  "a": "La póliza base de Enfermedades graves paga la suma global por el diagnóstico, no por la quimio. La quimioterapia la paga la cláusula de cáncer R2145 si el cliente la tiene:\n• Tratamiento del cáncer en un centro médico (radio o quimio): por día de tratamiento, Nivel 1 $100, Nivel 2 $200, Nivel 3 $250, Nivel 4 $350, con máximo por año calendario de $5,000 / $10,000 / $12,500 / $17,500.\n• Quimio fuera de un centro médico (por ejemplo en casa): $100 a $400 por mes, hasta 36 meses de por vida.\n• Medicamentos antináuseas o para el dolor durante la radio o quimio: $50 a $150, hasta 36 meses.\n• Inmunoterapia, terapia hormonal o dirigida tienen su propio beneficio de $100 a $400 por mes, hasta 36 meses.",
+  "src": "Guía Enfermedades graves, Sección 3: Cláusulas opcionales (cáncer R2145), págs. 16-17"
+ },
+ {
+  "p": "gen",
+  "q": [
+   "cuanto tiempo tengo para agregar un bebe recien nacido",
+   "agregar recien nacido",
+   "adopcion agregar hijo",
+   "bebe nuevo cubierto"
+  ],
+  "a": "El recién nacido queda cubierto desde que nace (o el niño adoptado / bajo crianza desde la fecha de colocación), pero esa cobertura termina a los 31 días si no se avisa. Para mantenerlo hay que enviar dentro de los 31 días del nacimiento o colocación: 1) aviso por escrito con el nombre y la fecha de nacimiento del niño, y 2) la prima adicional si se requiere.",
+  "src": "Guía Accidente, Requisitos de hijos dependientes · Guía Hospital, Personas aseguradas"
+ },
+ {
+  "p": "gen",
+  "q": [
+   "si mi cliente tiene medicare le puedo vender",
+   "cliente con medicare califica",
+   "medicare medicaid se puede vender",
+   "se le puede vender a alguien con medicare",
+   "persona con medicare"
+  ],
+  "a": "Sí, a una persona con Medicare se le puede vender, porque estas pólizas pagan sin importar otros seguros. Requisito: el titular elegible para Medicare debe firmar la declaración de divulgación de Medicare del producto y enviarla con la solicitud; sin ella la solicitud no se procesa.\n• Enfermedades graves (Active Care): formulario CIC1010.\n• Hospital: formulario N2082.\n• Accidente: formulario CIC1023.\nNo hace falta si solo el cónyuge o un hijo es el elegible para Medicare.",
+  "src": "Guía Enfermedades graves, Sección 1, pág. 5 · Guía Hospital, Sección 4, pág. 21 · Guía Accidente, Sección 1, pág. 8"
+ },
+ {
+  "p": "gen",
+  "q": [
+   "que pasa si el cliente cancela y le saco otra poliza",
+   "cancelar poliza y hacer una nueva",
+   "reemplazar la poliza del cliente por otra",
+   "cliente cancela y vuelve a aplicar"
+  ],
+  "a": "Te cobran la comisión. Si una póliza se cancela y se emitió otra del mismo tipo en los 120 días anteriores, se cobra (chargeback) el 100% de la comisión de la póliza nueva y se revierte el 100% del crédito de producción (Enfermedades graves y Accidente). En reemplazos internos la comisión se reduce 50%.\n• Hospital: si emites la nueva póliza de hospital y luego se cancela la anterior, NO se pagan comisiones por la nueva y se recupera cualquier anticipo ya pagado; además el cliente vuelve a empezar períodos de espera.\n• Si el cliente solo dejó vencer la póliza, se puede restablecer hasta 180 días después con nueva solicitud y suscripción, manteniendo el mismo número de póliza (después de 180 días es venta nueva).",
+  "src": "Guía Enfermedades graves, Sección 8, pág. 35 y Sección 10, págs. 40-41 · Guía Hospital, Sección 7, pág. 32 y Sección 9, pág. 38 · Guía Accidente, Sección 8, págs. 33-34 · Sección 10, págs. 39-40"
+ },
+ {
+  "p": "gen",
+  "q": [
+   "que pasa si el cliente no paga",
+   "cliente deja de pagar la poliza",
+   "se cayo el pago del cliente",
+   "poliza vencida por falta de pago"
+  ],
+  "a": "Si el cliente deja de pagar, la póliza vence (termina) por falta de pago.\n• Para ti como agente: si la póliza termina antes de que se recupere el adelanto de comisión, el saldo pendiente se cobra de inmediato.\n• El cliente puede restablecerla hasta 180 días después del vencimiento, con nueva solicitud y suscripción, y mantiene el mismo número de póliza. Después de 180 días es venta nueva.\n• Al restablecer hay un período de espera de 10 días y no se paga nada que haya pasado mientras estuvo sin cobertura.",
+  "src": "Guía Enfermedades graves, Sección 8, pág. 35 y Sección 10, págs. 40-41 · Guía Hospital, Sección 7, págs. 32-33 y Sección 9, pág. 38 · Guía Accidente, Sección 8"
+ },
+ {
+  "p": "gen",
+  "q": [
+   "cubre la diabetes",
+   "cliente diabetico califica",
+   "tiene diabetes puede comprar",
+   "diabetes insulina azucar",
+   "persona con diabetes"
+  ],
+  "a": "Sí se le puede vender a una persona con diabetes, con estos límites:\n• Enfermedades graves (Active Care): la diabetes NO está en las preguntas de la póliza base (cáncer, ataque cardíaco/derrame). Solo aparece en las preguntas de la cláusula de afecciones muy graves (R2147) y de la cláusula de UCI: si en los últimos 5 años fue tratado o diagnosticado con diabetes, esa persona no es elegible para esas dos cláusulas, pero sí para lo demás si contesta \"no\" a las otras preguntas. La cláusula R2147 paga 50% por amputación por diabetes por encima del tobillo (no paga debajo del tobillo ni dedos).\n• Accidente: la póliza base no tiene preguntas de salud, así que la diabetes no impide comprarla. Solo las cláusulas de discapacidad preguntan por diabetes dependiente de insulina o diagnosticada antes de los 40 años; si contesta \"sí\", no califica para la discapacidad, pero igual se emite la póliza de accidente.\n• Hospital (Indemnización hospitalaria y Hospital Assure): NO califica si en los últimos 3 años tuvo diabetes diagnosticada antes de los 40 años (no cuenta la del embarazo), diabetes que requiere insulina, complicaciones de diabetes que necesitaron hospitalización o amputaciones por diabetes. Si su diabetes no es nada de eso (por ejemplo, diagnosticada después de los 40 y controlada con pastillas) y contesta no a las demás preguntas, sí califica.",
+  "src": "Guía Enfermedades graves, Sección 3 (R2147), págs. 14-15 y Sección 18, pág. 70 (Sección III D de la solicitud) · Guía Accidente, Sección 4 y Sección 15, pág. 47 · Guía Hospital, Sección 4, pág. 22"
+ },
+ {
+  "p": "aa",
+  "q": [
+   "edad accidentassure",
+   "hasta que edad se vende accident assure",
+   "edades de emision accidentassure"
+  ],
+  "a": "AccidentAssure se vende de 18 a 69 años (titular y cónyuge). La comisión se paga para clientes de 18 a 69 años en la fecha de vigencia. Los beneficios de discapacidad y sus cláusulas terminan cuando el titular cumple 70.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, VA, VI y WV.",
+  "src": "Guía AccidentAssure (A3-BOOK-AGT-SP), Sección 3, pág. 9 · Sección 9, pág. 26"
+ },
+ {
+  "p": "aa",
+  "q": [
+   "preguntas de salud accidentassure",
+   "accidentassure emision garantizada",
+   "accident assure enfermo califica preexistente"
+  ],
+  "a": "La póliza base de AccidentAssure (desmembramiento y muerte accidentales) es de emisión garantizada: no tiene preguntas de salud ni limitación de preexistentes. Es renovable de por vida mientras se paguen las primas.\n• Solo la discapacidad (fuera del trabajo, 24 horas, por enfermedad) y la exención de primas piden preguntas de salud. Si contesta \"sí\", igual se emite la póliza base.\n• La cláusula de discapacidad por enfermedad sí tiene preexistentes (12 meses).\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, VA, VI y WV.",
+  "src": "Guía AccidentAssure (A3-BOOK-AGT-SP), Sección 4, págs. 12 y 15"
+ },
+ {
+  "p": "aa",
+  "q": [
+   "periodo de espera accidentassure",
+   "cuando empieza a cubrir accident assure"
+  ],
+  "a": "La póliza base no tiene período de espera: cubre desde la fecha de vigencia. Solo la cláusula de discapacidad por enfermedad tiene un período de eliminación de 14 días.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, VA, VI y WV.",
+  "src": "Guía AccidentAssure (A3-BOOK-AGT-SP), Sección 3, pág. 9"
+ },
+ {
+  "p": "aa",
+  "q": [
+   "niveles accidentassure cuanto paga hospital",
+   "accidentassure nivel 1 nivel 2",
+   "beneficios accident assure hospitalizacion uci emergencia"
+  ],
+  "a": "Tiene 2 niveles (Nivel 1 / Nivel 2):\n• Hospitalización (24 h o más, dentro de 30 días del accidente): $300 / $500 por día, hasta 365 días.\n• UCI: $600 / $1,000 por día, hasta 15 días.\n• Sala de emergencias (dentro de 72 h): adulto $300 / $500; niño $200 / $350.\n• Ambulancia terrestre $150 / $250; aérea $1,000 / $1,500.\n• Visita al médico $30 / $50 (hasta 2); fisioterapia $30 / $50 (hasta 8); imágenes (TC, RMN, ECG) $150 / $200.\n• Transporte $400 / $600; alojamiento familiar $100 / $125 por día; aparatos médicos $100 / $125; prótesis $500 / $750; sangre $100 / $200.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, VA, VI y WV.",
+  "src": "Guía AccidentAssure (A3-BOOK-AGT-SP), Sección 1, págs. 1-2"
+ },
+ {
+  "p": "aa",
+  "q": [
+   "fractura accidentassure cuanto paga",
+   "accident assure fractura brazo pierna dislocacion"
+  ],
+  "a": "Fracturas (Nivel 1 / Nivel 2): cadera o fémur $2,400 / $3,200; vértebras $2,200 / $2,900; pelvis $2,000 / $2,550; pierna $1,500 / $2,000; pie, tobillo o rótula $1,200 / $1,600; antebrazo o mano $1,200 / $1,600; parte superior del brazo $900 / $1,200; costilla, dedo o nariz $200 / $250.\n• Dislocaciones: cadera $2,200 / $3,000; rodilla $1,600 / $2,100; hombro $1,200 / $1,600.\n• Debe diagnosticarla y tratarla un médico dentro de 90 días del accidente.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, VA, VI y WV.",
+  "src": "Guía AccidentAssure (A3-BOOK-AGT-SP), Sección 1, pág. 2"
+ },
+ {
+  "p": "aa",
+  "q": [
+   "muerte accidental accidentassure",
+   "desmembramiento accident assure cuanto paga"
+  ],
+  "a": "Muerte accidental (dentro de 90 días), titular y cónyuge / hijos:\n• Nivel 1: transporte común $100,000 / $25,000; vehículo motorizado o peatón $75,000 / $18,750; otra muerte accidental (ej. motocicleta) $50,000 / $12,500.\n• Nivel 2: $150,000 / $37,500; $125,000 / $31,250; $75,000 / $18,750.\nDesmembramiento (dentro de 365 días): Nivel 1 un ojo/mano/pie/brazo/pierna $7,500 (hijo $1,875), más de uno $25,000; Nivel 2 $12,000 y $40,000.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, VA, VI y WV.",
+  "src": "Guía AccidentAssure (A3-BOOK-AGT-SP), Sección 1, pág. 3"
+ },
+ {
+  "p": "aa",
+  "q": [
+   "discapacidad accidentassure",
+   "accident assure incapacidad ingreso mensual",
+   "quien puede comprar discapacidad accidentassure"
+  ],
+  "a": "Discapacidad por accidente fuera del trabajo o de 24 horas (se escoge una): $500, $1,000, $1,500 o $2,000 al mes, hasta 12 meses.\n• Solo para el empleado, por deducción de nómina o cooperativa de crédito; no venta directa, no sindicatos ni asociaciones, no empleados 1099.\n• 90 días con el empleador y al menos 18 horas por semana.\n• Monto máximo por ingreso bruto mensual: $750-$1,499 → $500; $1,500-$2,249 → $1,000; $2,250-$2,999 → $1,500; $3,000 o más → $2,000 (total de todas las fuentes no más de 66-2/3%).\n• Clase de industria 4 no puede tener la de 24 horas. Termina a los 70.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, VA, VI y WV.",
+  "src": "Guía AccidentAssure (A3-BOOK-AGT-SP), Sección 1, págs. 3-4 · Sección 4, págs. 12-14"
+ },
+ {
+  "p": "aa",
+  "q": [
+   "clausulas accidentassure",
+   "clausula consultorio medico R1058",
+   "seguridad publica R1022PS",
+   "exencion de primas R1057"
+  ],
+  "a": "Cláusulas de AccidentAssure:\n• Discapacidad por enfermedad (R1022SD): hasta el mismo monto de la discapacidad por accidente, eliminación 14 días, no cubre embarazo normal.\n• Exención de primas (R1057): solo con discapacidad, solo al emitir.\n• Consultorio médico adicional (R1058): $200 por lesiones que la base no cubre (esguince, diente roto, quemadura de 1er grado) o $50 extra si se paga con otros beneficios.\n• Seguridad pública (R1022PS): $2,000 por herida de bala en servicio (bomberos, paramédicos, policía penitenciaria, etc.).\n• Devolución de primas (R1056ROP) cada 20 años o a los 75; valor en efectivo (R1056CV) cada 25 años. Solo al emitir y no en plan Artículo 125.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, VA, VI y WV.",
+  "src": "Guía AccidentAssure (A3-BOOK-AGT-SP), Sección 2, págs. 5-7"
+ },
+ {
+  "p": "aa",
+  "q": [
+   "accidentassure motocicleta cubre",
+   "accident assure moto"
+  ],
+  "a": "Sí. En AccidentAssure la motocicleta NO cuenta como vehículo motorizado, así que una muerte en moto se paga como \"muerte accidental\" (Nivel 1 $50,000; Nivel 2 $75,000 para titular y cónyuge). No se cubren carreras, acrobacias o pruebas de velocidad.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, VA, VI y WV.",
+  "src": "Guía AccidentAssure (A3-BOOK-AGT-SP), Sección 1, pág. 3 · Sección 4, pág. 16 · Sección 13, pág. 34"
+ },
+ {
+  "p": "aa",
+  "q": [
+   "exclusiones accidentassure",
+   "que no cubre accident assure"
+  ],
+  "a": "No cubre: guerra o servicio militar; suicidio o lesión intencional; accidentes a más de 64 km fuera de EE. UU., Canadá, México, Puerto Rico, Bahamas, Islas Vírgenes, Bermudas o Jamaica (salvo muerte accidental); carreras; aviación (pilotar, tripulación, saltar); aladeltismo, puenting, paracaidismo, parapente, montañismo; intoxicación legal o narcóticos sin receta; actos o trabajos ilegales; deportes pagados; enfermedad o proceso degenerativo.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, VA, VI y WV.",
+  "src": "Guía AccidentAssure (A3-BOOK-AGT-SP), Sección 4, pág. 16"
+ },
+ {
+  "p": "aa",
+  "q": [
+   "cuantas polizas de accidente puede tener accidentassure",
+   "limite hospital 1000 accidentassure"
+  ],
+  "a": "Una persona solo puede tener un producto de accidente de Washington National, y Nivel 1 o Nivel 2, no los dos. La hospitalización está limitada a $1,000 por día por persona y la UCI a $1,500 por día, sumando todas las aseguradoras.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, VA, VI y WV.",
+  "src": "Guía AccidentAssure (A3-BOOK-AGT-SP), Sección 4, pág. 12"
+ },
+ {
+  "p": "aa",
+  "q": [
+   "prima minima accidentassure",
+   "como se paga accident assure",
+   "dia de cobro accidentassure"
+  ],
+  "a": "No hay prima mínima. Se paga por deducción de nómina (9, 10, 12, 13, 24 o 26 veces al año), giro bancario mensual o factura directa semestral o anual. El día de cobro se escoge del 1 al 28 en el CI-747 (29, 30 y 31 pasan al 1, 2 y 3). Las tarifas son iguales en venta directa y en lugar de trabajo.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, VA, VI y WV.",
+  "src": "Guía AccidentAssure (A3-BOOK-AGT-SP), Sección 7, págs. 20-21"
+ },
+ {
+  "p": "aa",
+  "q": [
+   "fecha de vigencia accidentassure",
+   "cuando empieza la poliza accident assure"
+  ],
+  "a": "Venta directa: la fecha en que la oficina central recibe la solicitud (no puede ser antes). Lugar de trabajo: siempre el día 1; si llega del 1 al 15, el 1 del mes siguiente; si llega del 16 al 30, el 1 del mes subsiguiente.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, VA, VI y WV.",
+  "src": "Guía AccidentAssure (A3-BOOK-AGT-SP), Sección 5, pág. 18"
+ },
+ {
+  "p": "aa",
+  "q": [
+   "recien nacido accidentassure",
+   "hijos accidentassure",
+   "quien puede estar cubierto accident assure"
+  ],
+  "a": "Planes: individual, individual + cónyuge, individual + hijo(s) y familiar. Hijos menores de 26, solteros y dependientes (o discapacitados).\n• Recién nacido: con plan familiar o individual + hijos queda cubierto sin aviso ni prima extra. Con individual o individual + cónyuge está cubierto 31 días; para seguir, hay que avisar por escrito y pagar la prima dentro de 31 días.\n• El agente puede comprarla (no la discapacidad); la prima no se descuenta de comisiones.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, VA, VI y WV.",
+  "src": "Guía AccidentAssure (A3-BOOK-AGT-SP), Sección 3, págs. 8-9"
+ },
+ {
+  "p": "aa",
+  "q": [
+   "restablecer accidentassure",
+   "reinstalar poliza accident assure"
+  ],
+  "a": "Hasta 90 días vencida: se restablece como si no hubiera vencido (comisión del agente original protegida). Con ROP/CV vencida más de 90 días y hasta 5 años en vigor: se puede restablecer. Sin ROP/CV y más de 90 días: no se restablece, es venta nueva. Siempre requiere nueva solicitud y suscripción; cubre accidentes después del restablecimiento y otras pérdidas 10 días después.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, VA, VI y WV.",
+  "src": "Guía AccidentAssure (A3-BOOK-AGT-SP), Sección 8, págs. 23-24"
+ },
+ {
+  "p": "aa",
+  "q": [
+   "comision accidentassure chargeback",
+   "reemplazo accident assure comision",
+   "anticipo accidentassure"
+  ],
+  "a": "Reemplazo interno: comisión reducida 50%. Si se cancela una póliza y se emitió otra del mismo tipo en los 120 días anteriores, se reintegra 100% de la comisión y del crédito (se procesa el día 15 de cada mes). Anticipo = prima modal x modo x tasa de comisión x tasa de anticipo (ej. $35 x 12 x 35% x 60% = $88.20). Pago por EFT, mínimo $25, los lunes. No se permiten conversiones de otra póliza de accidente WN a AccidentAssure.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, VA, VI y WV.",
+  "src": "Guía AccidentAssure (A3-BOOK-AGT-SP), Sección 8, págs. 22 y 24 · Sección 9, págs. 26-27"
+ },
+ {
+  "p": "aa",
+  "q": [
+   "reclamacion accidentassure",
+   "claim accident assure formulario"
+  ],
+  "a": "Formulario AISC (WNbizlink.com), firmado por titular y médico, con facturas detalladas (no sirve una EOB de otra aseguradora). Enviar a Claim Processing, Washington National, P.O. Box 2024, Carmel, IN 46082-2024, o fax (317) 208-8656. La discapacidad no se coordina con compensación laboral (workers' comp).\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, VA, VI y WV.",
+  "src": "Guía AccidentAssure (A3-BOOK-AGT-SP), Sección 10, pág. 28"
+ },
+ {
+  "p": "aa",
+  "q": [
+   "mejora de categoria accidentassure",
+   "subir nivel accident assure"
+  ],
+  "a": "Se puede subir de Nivel 1 a Nivel 2, agregar consultorio médico o seguridad pública, subir o agregar discapacidad, o agregar un familiar, con solicitud AP-1059R y C-NBT, sujeto a suscripción. Entra en vigor el siguiente aniversario mensual. Cambios no se piden en los primeros 30 días.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, VA, VI y WV.",
+  "src": "Guía AccidentAssure (A3-BOOK-AGT-SP), Sección 8, pág. 22"
+ },
+ {
+  "p": "aa",
+  "q": [
+   "peso altura accidentassure",
+   "tabla peso accident assure"
+  ],
+  "a": "Solo aplica a la cláusula de discapacidad por enfermedad; la póliza de accidente no pide peso ni altura. Ejemplos de peso máximo: hombre 1,70 m 106,6 kg; 1,75 m 111,6 kg; 1,80 m 117 kg. Mujer 1,60 m 93,4 kg; 1,65 m 98,4 kg; 1,70 m 103,4 kg.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, VA, VI y WV.",
+  "src": "Guía AccidentAssure (A3-BOOK-AGT-SP), Sección 4, págs. 13-14"
+ },
+ {
+  "p": "ha",
+  "q": [
+   "que es hospital assure",
+   "cuanto paga hospital assure",
+   "suma global hospital assure"
+  ],
+  "a": "Hospital Assure paga en efectivo al cliente:\n• Suma global por hospitalización (23 horas o más): $1,000, $2,000, $3,000, $4,000 o $5,000, una vez por año calendario por persona.\n• Paciente ambulatorio (menos de 23 h, observación o cirugía ambulatoria): $100 por día, 2 días al año.\n• Sala de emergencias o urgencias: $100 por día, 2 días al año.\n• Centro de rehabilitación: $100 por día, 15 días por hospitalización, 30 al año.\n• Exención de prima si el titular está hospitalizado más de 30 días seguidos.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, UT, VA, VI y WV.",
+  "src": "Folleto Hospital Assure (H3-BR-ROP-SP), Opciones de cobertura"
+ },
+ {
+  "p": "ha",
+  "q": [
+   "clausula bienestar hospital assure",
+   "visita medico telemedicina hospital assure",
+   "laboratorio radiografias hospital assure"
+  ],
+  "a": "Cláusula de bienestar y diagnóstico: visita al médico (incluye telemedicina y examen de bienestar) $25 por día; laboratorio y radiografías $50 por día; imágenes (TC, RMN, ECG, etc.) $100 por día; exámenes de diagnóstico (colonoscopia, endoscopia, etc.) $100 por día. Cada uno: 3 días al año individual; 3 por persona hasta 6 al año en planes con familia.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, UT, VA, VI y WV.",
+  "src": "Folleto Hospital Assure (H3-BR-ROP-SP), Cláusulas opcionales"
+ },
+ {
+  "p": "ha",
+  "q": [
+   "clausula beneficios complementarios hospital assure",
+   "hospital assure diario uci cirugia ambulancia"
+  ],
+  "a": "Cláusula de beneficios complementarios (Plan 1 / 2 / 3): suma global adicional $100 / $200 / $300 por día (3 días al año); hospitalización diaria $50 / $100 / $150 por día hasta 365 días; UCI $100 / $200 / $300 por día; ambulatorio y rehabilitación adicional $50 / $100 / $150; cirugía de $100 a $1,000; ambulancia terrestre $200, aérea $2,000 (3 viajes al año, hasta 6 en familia).\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, UT, VA, VI y WV.",
+  "src": "Folleto Hospital Assure (H3-BR-ROP-SP), Cláusulas opcionales"
+ },
+ {
+  "p": "ha",
+  "q": [
+   "periodo de espera hospital assure",
+   "preexistente hospital assure"
+  ],
+  "a": "Enfermedad: 30 días de espera; si se diagnostica o da síntomas en esos 30 días, solo se paga tratamiento que empiece después de 12 meses (o el cliente puede anular la póliza con reembolso total). Accidente: sin período de espera. Preexistentes (12 meses antes): no se pagan en los primeros 12 meses.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, UT, VA, VI y WV.",
+  "src": "Folleto Hospital Assure (H3-BR-ROP-SP), Limitaciones y exclusiones"
+ },
+ {
+  "p": "ha",
+  "q": [
+   "devolucion de prima hospital assure",
+   "rop hospital assure"
+  ],
+  "a": "Con la cláusula de devolución de primas, recibe todas las primas pagadas menos reclamaciones cada 20 años (o en el aniversario después de cumplir 75). Si empieza el período con 65 o más, cada 10 años. No disponible en plan Artículo 125.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, UT, VA, VI y WV.",
+  "src": "Folleto Hospital Assure (H3-BR-ROP-SP), Devolución de la prima"
+ },
+ {
+  "p": "ha",
+  "q": [
+   "exclusiones hospital assure",
+   "que no cubre hospital assure"
+  ],
+  "a": "No cubre: cirugía estética o electiva, dental (salvo accidente), aviación, actividades peligrosas (paracaidismo, buceo, escalada, etc.), actos ilegales, intoxicación o drogas, trastorno mental sin origen orgánico, abuso de sustancias, carreras, lesiones autoinfligidas, suicidio, deportes pagados, viaje a más de 64 km fuera de EE. UU., Canadá y Puerto Rico, rutina de la vista, guerra o servicio militar, ni el embarazo de un hijo dependiente.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, UT, VA, VI y WV.",
+  "src": "Folleto Hospital Assure (H3-BR-ROP-SP), Limitaciones y exclusiones"
+ },
+ {
+  "p": "ha",
+  "q": [
+   "hospital assure es renovable",
+   "hospital assure portabilidad sube precio"
+  ],
+  "a": "Renovación garantizada de por vida mientras pague. Es portátil: sigue si cambia de trabajo, se muda, se jubila o pasa a Medicare. La prima no sube a menos que suban todas las de ese tipo en el estado. Paga directo al cliente y lo puede usar como quiera.\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, UT, VA, VI y WV.",
+  "src": "Folleto Hospital Assure (H3-BR-ROP-SP), Garantías"
+ },
+ {
+  "p": "aa",
+  "q": [
+   "en que estados se vende accidentassure",
+   "estados disponibles accidentassure",
+   "accidentassure disponible en florida texas",
+   "accidentassure en mi estado"
+  ],
+  "a": "AccidentAssure solo se vende y cubre en estos estados: California (CA), Idaho (ID), Illinois (IL), Luisiana (LA), Misuri (MO), Virginia (VA), Islas Vírgenes (VI) y Virginia Occidental (WV). En Utah NO se vende AccidentAssure: ahí se vende Accidente (Accident Insurance A4). En cualquier otro estado (por ejemplo Florida o Texas) no está disponible; ahí usa el producto de Accidente que corresponde a ese estado.",
+  "src": "Indicación de la agencia (CFAG) y ficha A3-BOOK-AGT-SP-1218 en WNbizlink"
+ },
+ {
+  "p": "ha",
+  "q": [
+   "en que estados se vende hospital assure",
+   "estados disponibles hospital assure",
+   "hospital assure disponible en florida texas",
+   "hospital assure en mi estado"
+  ],
+  "a": "Hospital Assure solo se vende y cubre en estos estados: California (CA), Idaho (ID), Illinois (IL), Luisiana (LA), Misuri (MO), Utah (UT), Virginia (VA), Islas Vírgenes (VI) y Virginia Occidental (WV). En Utah se vende Hospital Assure, NO la póliza de Indemnización hospitalaria (H4). En cualquier otro estado (por ejemplo Florida o Texas) no está disponible; ahí usa la de Indemnización hospitalaria.",
+  "src": "Indicación de la agencia (CFAG) y ficha A3-BOOK-AGT-SP-1218 en WNbizlink"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "hospital indemnity en utah",
+   "se vende hospital en utah",
+   "utah que hospital vendo"
+  ],
+  "a": "En Utah NO se vende la póliza de Indemnización hospitalaria (H4); en Utah se vende Hospital Assure.\n• Hospital Assure solo está en CA, ID, IL, LA, MO, UT, VA, VI y WV.",
+  "src": "Indicación de la agencia (CFAG)"
+ },
+ {
+  "p": "ha",
+  "q": [
+   "preexistente hospital assure",
+   "afección preexistente indemnización hospital assurearia"
+  ],
+  "a": "Hospital Assure tiene la misma suscripción que la Indemnización hospitalaria:\nAfección preexistente es una condición con síntomas que harían buscar diagnóstico o tratamiento, o por la que un médico recomendó o dio tratamiento o recetó medicamentos, en los 12 meses antes de la fecha de vigencia. Puede existir sin diagnóstico.\n• No se pagan beneficios por una afección preexistente durante los primeros 12 meses de cobertura de esa persona.",
+  "src": "Guía Hospital, Sección 3, págs. 16 y 18"
+ },
+ {
+  "p": "ha",
+  "q": [
+   "edades de emisión hospital assure",
+   "hasta qué edad se vende hospital assure",
+   "edad máxima indemnización hospital assurearia",
+   "hasta que edad puedo vender hospital assure",
+   "vender hospital assure a alguien de 80 años",
+   "persona mayor hospital assure"
+  ],
+  "a": "Hospital Assure tiene la misma suscripción que la Indemnización hospitalaria:\nTitular y cónyuge: de 18 a 85 años (póliza base y cláusulas). La cláusula ROP/CV: de 18 a 75 años. Hijos: desde el nacimiento hasta los 26 años (puede variar por estado).\n• Si el titular tiene 85 o menos pero el cónyuge tiene más de 85, el cónyuge no puede cubrirse; el titular compra Individual o Individual + hijos.",
+  "src": "Guía Hospital, Sección 4, pág. 20 · Sección 6, pág. 29"
+ },
+ {
+  "p": "ha",
+  "q": [
+   "preguntas de salud hospital assure",
+   "emisión simplificada hospital assure cuántas preguntas",
+   "emisión garantizada hospital assure",
+   "cuales son las preguntas de salud de hospital",
+   "que condiciones no califican para hospital",
+   "enfermedades que no aceptan en hospital"
+  ],
+  "a": "Hospital Assure tiene la misma suscripción que la Indemnización hospitalaria:\nEn venta individual es emisión simplificada con 8 preguntas de salud de SÍ o NO. Si contesta SÍ a cualquiera, esa persona no es elegible (las demás personas de la solicitud sí pueden entrar):\n1. VIH, SIDA o ARC en los últimos 10 años.\n2. En los últimos 5 años: ataque isquémico transitorio (TIA), derrame cerebral, cualquier cáncer (excepto cáncer de piel no melanoma o de seno), o trasplante de órgano o médula ósea.\n3. Cáncer de seno en los últimos 2 años.\n4. En los últimos 3 años: EPOC, bronquitis crónica, enfisema, fibrosis pulmonar o quística; angina, enfermedad coronaria, infarto, angioplastia o stent, bypass; cardiomiopatía, insuficiencia cardíaca, marcapasos, desfibrilador, fibrilación auricular, defecto cardíaco congénito no corregido, enfermedad vascular periférica; anemia falciforme, lupus, artritis psoriásica; esclerosis múltiple, distrofia muscular; Parkinson, demencia, Alzheimer; epilepsia o convulsiones; bipolar, esquizofrenia u otro trastorno psicótico, o trastorno mental con antipsicóticos u hospitalización; diabetes antes de los 40 años (no la del embarazo), diabetes con insulina, complicaciones de diabetes con hospitalización o amputación; Crohn, colitis o proctitis ulcerosa, pancreatitis, enfermedad del hígado o de los riñones; abuso de drogas, alcohol u otras sustancias.\n5. Estar internado en hospital u hogar de ancianos, o que el médico lo haya recomendado.\n6. Estar embarazada, esperar un bebé o estar en tratamiento de fertilidad.\n7. En los últimos 12 meses, un procedimiento o cirugía (no cosmética) recomendado o planeado que no se ha hecho.\n8. En los últimos 12 meses, cirugía, tratamiento, consulta o exámenes aconsejados que no se han completado, o resultados pendientes.\n• La emisión garantizada (GI) NO existe en venta individual; solo en lugar de trabajo, sindicatos o asociaciones con la participación mínima. Si es conversión garantizada no se contestan.",
+  "src": "Aplicación de Hospital H4-APP-FL-DIR (01/26), Sección IV, traducida"
+ },
+ {
+  "p": "ha",
+  "q": [
+   "peso y estatura hospital assure",
+   "tabla altura peso indemnización hospital assurearia"
+  ],
+  "a": "Hospital Assure tiene la misma suscripción que la Indemnización hospitalaria:\nSí, con emisión simplificada el titular y el cónyuge deben cumplir la tabla unisex (mínimo y máximo en libras). Ejemplos: 5'0\" de 82 a 194; 5'4\" de 93 a 221; 5'6\" de 99 a 235; 5'8\" de 105 a 249; 5'10\" de 112 a 264; 6'0\" de 118 a 279.",
+  "src": "Guía Hospital, Sección 4, pág. 23"
+ },
+ {
+  "p": "ha",
+  "q": [
+   "quién se puede asegurar hospital assure",
+   "hijos hasta qué edad hospital assure",
+   "agregar recién nacido"
+  ],
+  "a": "Hospital Assure tiene la misma suscripción que la Indemnización hospitalaria:\nOpciones: Individual, Individual + hijos, Individual + cónyuge y Familiar. Todos los hijos deben aparecer en la solicitud.\n• Hijos: naturales, hijastros, adoptados, de crianza o por tutela (incluye nietos), solteros, dependientes y menores de 26.\n• Hijo con discapacidad antes de los 26 puede seguir cubierto si se prueba dentro de 31 días.\n• Recién nacido: cubierto desde que nace; hay que avisar por escrito con nombre y fecha de nacimiento dentro de 31 días.",
+  "src": "Guía Hospital, Sección 4, pág. 19"
+ },
+ {
+  "p": "ha",
+  "q": [
+   "medicare hospital assure formulario N2082",
+   "vender hospital assure a persona con medicare"
+  ],
+  "a": "Hospital Assure tiene la misma suscripción que la Indemnización hospitalaria:\nSí se puede, porque paga sin importar otros seguros. El titular elegible para Medicare debe firmar la declaración de divulgación N2082 y enviarla con la solicitud; sin ella no se procesa. No se necesita si solo el cónyuge o un hijo es elegible.\n• Con Medicaid, el cliente debe entender que Medicaid probablemente reducirá o eliminará sus beneficios de Washington National.",
+  "src": "Guía Hospital, Sección 4, pág. 21"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "preguntas de salud enfermedades graves cuales son",
+   "que condiciones no califican para critical illness",
+   "enfermedades que no aceptan en active care",
+   "preguntas de cancer active care"
+  ],
+  "a": "Las preguntas dependen de la cobertura que pida. Si contesta SÍ, esa persona no es elegible para esa cobertura:\n• Para todos: VIH, SIDA o ARC en los últimos 10 años (no es elegible para nada).\n• Cáncer: en los últimos 5 años trastorno de la sangre, cáncer o tumor maligno (excepto seno), carcinoma, EPOC, cirrosis, enfisema, hepatitis B o C, Hodgkin, leucemia, linfoma, sarcoma, o una condición premaligna; cáncer de seno en los últimos 2 años; en 12 meses, exámenes o tratamientos pendientes o resultados anormales por esas condiciones.\n• Ataque al corazón y derrame: en los últimos 5 años angina, cardiomiopatía, insuficiencia cardíaca, stent, bypass, enfermedad coronaria, infarto, enfermedad o cirugía del corazón, enfermedad vascular periférica, nitroglicerina recetada, derrame, TIA, defecto congénito no corregido, insuficiencia vascular u otra anormalidad del corazón o cerebrovascular; presión mayor de 150/95 en los últimos 6 meses; en 12 meses, exámenes pendientes o resultados anormales por esas condiciones.\n• Cláusula de afecciones muy graves: en los últimos 5 años función renal anormal, Alzheimer, ELA, cardiomiopatía, enfermedad crónica del hígado, demencia, diabetes, reemplazo de válvula, enfermedad o falla renal, diálisis, esclerosis múltiple, trasplante, Parkinson o fibrosis pulmonar.\n• Si pide la cláusula de UCI, contesta todas las preguntas.\n• Si no califica para cáncer, puede pedir corazón/derrame, y al revés.",
+  "src": "Aplicaciones WN (traducidas)"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "pregunta de tabaco enfermedades graves",
+   "fumador critical illness",
+   "usa nicotina vape active care",
+   "fuma puede comprar"
+  ],
+  "a": "Sí puede comprar; fumar no lo descalifica. La aplicación pregunta si en los últimos 10 años alguna persona propuesta usó productos de tabaco o cualquier sustituto de nicotina (sí o no por cada persona). Afecta la tarifa: hay clase fumador y no fumador, y si el titular o el cónyuge fuma, toda la póliza se cobra con tarifa de tabaco.",
+  "src": "Aplicaciones WN (traducidas)"
+ },
+ {
+  "p": "ac",
+  "q": [
+   "presion alta califica enfermedades graves",
+   "hipertension active care",
+   "presion arterial 150 95"
+  ],
+  "a": "Para la cobertura de ataque al corazón y derrame (plan base o cláusula), NO califica si tuvo una lectura de presión mayor de 150 sistólica o 95 diastólica en los últimos 6 meses. Sí puede pedir solo la cobertura de cáncer si contesta no a esas preguntas. Para Hospital la presión alta no está en las preguntas de salud.",
+  "src": "Aplicaciones WN (traducidas)"
+ },
+ {
+  "p": "gen",
+  "q": [
+   "tuvo cancer puede comprar",
+   "cancer de seno califica",
+   "sobreviviente de cancer",
+   "cancer hace años"
+  ],
+  "a": "Depende del tiempo y del producto:\n• Hospital y Hospital Assure: no califica si en los últimos 5 años tuvo cualquier cáncer (excepto piel no melanoma o seno) o si en los últimos 2 años tuvo cáncer de seno. Después de ese tiempo sí puede.\n• Enfermedades graves (Active Care): para la cobertura de cáncer no califica si en los últimos 5 años tuvo cáncer (excepto seno) o condición premaligna, o en los últimos 2 años cáncer de seno. Sí puede pedir la cobertura de corazón y derrame si contesta no a esas preguntas.\n• Accidente y AccidentAssure: la póliza base no tiene preguntas de salud, así que sí puede.",
+  "src": "Aplicaciones WN (traducidas)"
+ },
+ {
+  "p": "gen",
+  "q": [
+   "VIH SIDA califica",
+   "cliente con VIH"
+  ],
+  "a": "Si en los últimos 10 años dio positivo a VIH o fue diagnosticado con SIDA o ARC, esa persona NO es elegible para Hospital, Hospital Assure ni Enfermedades graves (ni para la cláusula de discapacidad por enfermedad de AccidentAssure). La póliza base de Accidente y de AccidentAssure no tiene preguntas de salud.",
+  "src": "Aplicaciones WN (traducidas)"
+ },
+ {
+  "p": "gen",
+  "q": [
+   "puedo vender si tiene cirugia pendiente",
+   "tiene examenes pendientes",
+   "resultados pendientes del medico"
+  ],
+  "a": "• Hospital y Hospital Assure: NO califica si en los últimos 12 meses le recomendaron o planearon un procedimiento o cirugía (no cosmética) que no se ha hecho, o le aconsejaron tratamiento o exámenes no completados, o tiene resultados pendientes. Tampoco si está internado o le recomendaron internarse.\n• Enfermedades graves: solo descalifica si los exámenes o tratamientos pendientes, o resultados anormales en 12 meses, son por las condiciones de cáncer, corazón/derrame o afecciones muy graves que pregunta la aplicación.\n• Accidente: la póliza base no pregunta.",
+  "src": "Aplicaciones WN (traducidas)"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "epoc asma hospital",
+   "bronquitis cronica enfisema hospital",
+   "problemas del corazon hospital fibrilacion"
+  ],
+  "a": "Para Hospital (y Hospital Assure) NO califica si en los últimos 3 años fue tratado o diagnosticado con EPOC, bronquitis crónica, enfisema, fibrosis pulmonar o quística, angina, enfermedad coronaria, infarto, stent o angioplastia, bypass, cardiomiopatía, insuficiencia cardíaca, marcapasos, desfibrilador, fibrilación auricular, defecto cardíaco congénito no corregido o enfermedad vascular periférica. El asma no está en la lista.",
+  "src": "Aplicaciones WN (traducidas)"
+ },
+ {
+  "p": "hosp",
+  "q": [
+   "salud mental bipolar esquizofrenia hospital califica",
+   "depresion ansiedad califica hospital"
+  ],
+  "a": "Para Hospital (y Hospital Assure) NO califica si en los últimos 3 años fue tratado o diagnosticado con trastorno bipolar, esquizofrenia, trastorno esquizoafectivo u otro trastorno psicótico, o cualquier trastorno mental que requirió medicamento antipsicótico, hospitalización o internamiento. La depresión o ansiedad sin eso no están en la lista.",
+  "src": "Aplicaciones WN (traducidas)"
+ },
+ {
+  "p": "aa",
+  "q": [
+   "preguntas de salud discapacidad accidentassure",
+   "quien califica discapacidad accident assure",
+   "preguntas incapacidad accidentassure"
+  ],
+  "a": "Las preguntas solo son para la discapacidad (solo el solicitante principal). La póliza base no tiene preguntas.\n• Toda discapacidad: NO califica si en 5 años tuvo condena por delito grave, cargo por manejar bajo alcohol o drogas, 3 o más infracciones de tránsito, cárcel o libertad condicional; si otra discapacidad más esta pasa del 66 2/3% del ingreso; si hoy no puede hacer tareas importantes de su trabajo; si en 12 meses faltó 5 días seguidos o más por enfermedad o lesión (no embarazo normal); si en 12 meses tuvo problemas de rodilla, espalda, columna, cuello, articulaciones, cadera o tobillo, túnel carpiano, artritis psoriásica o reumatoide, radiculopatía o ciática; o en 5 años fatiga crónica o fibromialgia.\n• Corto plazo 24 horas: no califica si tiene compensación laboral en su trabajo de tiempo completo.\n• Discapacidad por enfermedad: además pregunta estatura y peso y una lista de condiciones (diabetes con insulina o antes de 40, corazón, cáncer en 5 años, seno en 2, VIH, hospital más de 24 horas en 12 meses, etc.).\n• Recuerda: solo disponible en CA, ID, IL, LA, MO, VA, VI y WV.",
+  "src": "Aplicaciones WN (traducidas)"
+ },
+ {
+  "p": "acc",
+  "q": [
+   "clausula bienestar accidente",
+   "examen de bienestar accidente 50",
+   "consultorio medico accidente clausula"
+  ],
+  "a": "Cláusulas opcionales de Accidente (costo adicional):\n• Consultorio médico: paga un beneficio adicional cuando va al médico después de un accidente; 1 visita por accidente cubierto y 2 visitas más por año calendario.\n• Bienestar: $50 por un examen de bienestar al año por persona, después de 30 días de espera (sin espera en Oklahoma).\n• Seguridad pública: $5,000 por herida de bala en servicio, solo policías, oficiales de custodia, libertad condicional y penitenciarios, técnicos de emergencias, paramédicos y bomberos; tratado en hospital dentro de 24 horas.",
+  "src": "Aplicaciones WN (traducidas)"
+ }
+]

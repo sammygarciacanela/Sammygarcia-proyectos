@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pregúntale a la guía</title>
+<meta name="description" content="Asistente de preguntas sobre pólizas suplementarias de Washington National para agentes de seguros. Escribes una duda sobre Active Care, Hospital, Hospital Assure, Accidente, AccidentAssure o la aplicación y responde solo con lo que dicen las guías para el agente, los folletos y la aplicación oficiales, citando documento y página. Página en español de una sola columna, azul marino, blanco y dorado, con caja de pregunta grande, filtros por producto y fuentes desplegables.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: claro y directo, para un agente en llamada que necesita la respuesta ya.
+   IDEA: ficha de consulta rápida de la agencia, junto al teléfono.
+   PICTURE: la caja de pregunta sobre la franja azul marino es la imagen.
+   COLOUR and TYPE: colores CFAG: azul marino #1B2A4A, blanco y dorado #F3DC8A; Space Grotesk 700 + Inter.
+   LAYOUT: una columna de 780px; pregunta arriba en la franja azul, respuesta y fuentes debajo. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1626);--ink:light-dark(#1B2A4A,#eef2f8);--mut:light-dark(#4d5a73,#a9b4c8);--line:light-dark(#dfe4ee,#26324a);--gold:#F3DC8A;--navy:#1B2A4A;--card:light-dark(#f4f6fa,#152038)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:780px;margin:0 auto}
+.top{background:var(--navy);color:#fff;border-bottom:6px solid var(--gold)}
+h1{font:700 clamp(32px,6vw,48px)/1.05 "Space Grotesk",system-ui,sans-serif;margin:0 0 10px;text-wrap:balance;color:#fff}
+.lead{margin:0 0 22px;max-width:60ch;color:#fff;opacity:.9}
+form{display:flex;flex-direction:column;gap:12px}
+textarea{font:inherit;font-size:17px;width:100%;min-height:104px;padding:14px 16px;border:2px solid var(--gold);border-radius:12px;background:#fff;color:#1B2A4A;resize:vertical}
+textarea:focus,button:focus-visible,.chip:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{font:500 14px Inter,sans-serif;min-height:40px;padding:8px 14px;border-radius:999px;border:1.5px solid #fff;background:transparent;color:#fff;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1B2A4A}
+.go{font:700 17px "Space Grotesk",sans-serif;min-height:48px;padding:10px 26px;border-radius:12px;border:0;background:var(--gold);color:#1B2A4A;cursor:pointer}
+.go:disabled{opacity:.5;cursor:wait}
+.hint{font-size:14px;color:var(--mut)}
+.top .hint{color:#fff;opacity:.8}
+.sugs{margin-top:6px}
+.sug{font:14px Inter,sans-serif;min-height:40px;padding:8px 12px;border-radius:10px;border:1px dashed var(--gold);background:transparent;color:#fff;cursor:pointer;text-align:left}
+.ans{border-left:4px solid var(--gold);padding:4px 0 4px 18px;margin:0 0 22px}
+.ans h2{font:700 24px/1.2 "Space Grotesk",sans-serif;margin:0 0 10px}
+.ans .q{font-size:14px;color:var(--mut);margin:0 0 6px}
+.out{white-space:pre-wrap;font-size:17px}
+.mode{display:inline-block;font-size:13px;padding:3px 10px;border-radius:999px;background:var(--card);color:var(--mut);margin-bottom:10px}
+details{border:1px solid var(--line);border-radius:10px;margin:8px 0;background:var(--card)}
+summary{cursor:pointer;padding:12px 14px;font-weight:600;font-size:15px;min-height:44px}
+summary span{font-weight:400;color:var(--mut)}
+details pre{margin:0;padding:0 14px 14px;font:13px/1.5 ui-monospace,Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere;max-height:380px;overflow:auto}
+mark{background:var(--gold);color:#1B2A4A;border-radius:3px}
+.empty{color:var(--mut)}
+.hist h3{font:700 18px "Space Grotesk",sans-serif;margin:28px 0 8px}
+.note{font-size:14px;color:var(--mut);border-top:1px solid var(--line);padding-top:18px;margin-top:30px}
+.warn{font-size:14px;font-weight:600;margin:-8px 0 20px;padding:8px 12px;border:1.5px solid var(--gold);color:var(--gold);border-radius:10px;display:inline-block}
+.src{font-size:14px;color:var(--mut);margin:12px 0 0}
+.more>summary{font-weight:500;color:var(--mut)}
+.more{background:transparent;border:0}
+.copy{font:500 14px Inter,sans-serif;min-height:40px;padding:6px 14px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;margin-top:10px}
+.alt{margin:.6em 0}.alt p{margin:.2em 0;font-size:.9em;color:#555}.alt button{display:block;margin:.3em 0;padding:.45em .7em;border:1px solid var(--gold);background:#fffbea;border-radius:8px;cursor:pointer;text-align:left;font:inherit}
+.tip{white-space:pre-line;margin:.7em 0 .3em;font-size:.92em;font-style:italic;color:#1B2A4A}
+.cons{display:inline-block;margin-top:.5em;padding:10px 16px;border-radius:10px;background:var(--gold);color:#1B2A4A;font:600 15px Inter,sans-serif;text-decoration:none;font-style:normal}.consrow{margin:-12px 0 20px}.warn2{margin:0 0 20px;display:table}.cons{border:0;cursor:pointer}.consmsg{margin-left:.6em;font-size:.9em}.rem{background:#fffbea;border:1.5px solid var(--gold);border-radius:10px;padding:10px 12px;margin:.5em 0 .8em}.rem p{margin:0 0 .3em;font-weight:600;color:#1B2A4A}
+</style>
+</head>
+<body>
+<section class="band top">
+ <div class="wrap">
+  <h1>Pregúntale a la guía</h1>
+  <p class="lead">Escribe tu duda sobre una póliza de Washington National. Te da la respuesta directa, sacada solo de las Guías para el agente, los folletos y la aplicación oficiales.</p>
+  <p class="warn" style="display:table">Solo para agentes licenciados. Las guías son material de uso exclusivo del agente: no compartas este link ni sus textos con clientes.</p>
+  <p class="warn warn2">Recuerda: el cliente debe firmar el consentimiento en cada aplicación. Presiona el botón para descargarlo.</p>
+  <p class="consrow"><button type="button" class="cons">Descargar consentimiento (PDF)</button><span class="consmsg" role="status"></span></p>
+  <form id="f">
+   <label for="q" class="hint">Tu pregunta</label>
+   <textarea id="q" placeholder="Ej.: ¿Active Care cubre cáncer de piel? ¿Cuánto tiempo hay que esperar?" required></textarea>
+   <div class="row" role="group" aria-label="Producto" id="chips"></div>
+   <div class="row"><button class="go" id="go" type="submit">Responder</button><span class="hint" id="st"></span></div>
+  </form>
+  <div class="row sugs" id="sugs"></div>
+ </div>
+</section>
+<section class="band">
+ <div class="wrap">
+  <div id="res"><p class="empty">Aquí aparece la respuesta. Puedes escoger el producto para que busque solo en esa guía.</p></div>
+  <div class="hist" id="hist"></div>
+  <p class="note">Documentos cargados: Guía para el agente de Enfermedades graves (C3-BOOK-AGT-SP-0923), de Indemnización hospitalaria (H4-0144-AGGD) y de Accidente (A4-BOOK-AGT-SP) y de AccidentAssure (A3-BOOK-AGT-SP-1218); folletos Active Care (AC3-BR-12-TX-SP), Hospital (H4I-0402-BR-SP), Hospital Assure (H3-BR-ROP-SP) y Accidente; aplicaciones de Enfermedades graves (C3-APP-FL-DIR), Hospital (H4-APP-FL-DIR), Accidente (A4-APP-FL-DIR) y AccidentAssure (A3-BOOK-FL-APP) traducidas al español, cláusulas de Accidente (A4-DIR-RIDER-SP), libro de aplicación Active Care Florida (AC-BOOK-FL-APP 08/25) y consentimiento WN-FRM-3023. Actualizado el 16 de diciembre de 2026. Si la duda no está en estos documentos, el asistente lo dice y no inventa. Las condiciones finales son las de la póliza emitida. Herramienta de apoyo para agentes; no compartas datos personales de clientes aquí.</p>
+ </div>
+</section>
+<script>
+{
+const PRODS=[["all","Todas"],["ac","Enfermedades graves / Active Care"],["hosp","Hospital"],["acc","Accidente"],["aa","AccidentAssure"],["ha","Hospital Assure"],["app","Aplicación y consentimiento"]];
+const SUGS=["¿Cuál es el período de espera de enfermedades graves?","¿Qué edades se pueden emitir en Hospital?","¿Accidente cubre lesiones en el trabajo?","¿Se le puede vender a alguien con Medicare?","¿Qué condiciones preexistentes se excluyen?","¿La póliza de hospital cubre el embarazo?"];
+let prod="all",KB=[],idx=null,sample=null,busy=false;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fold=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+const STOP=new Set("el la los las un una unos unas de del al a en y o que se si no es por para con como mi me te le lo su sus mas cual cuales cuanto cuantos cuanta que hay puede pueden tiene tienen esta este esto eso ser son the of and to in for is are on with or be it as by an this that what how does do".split(" "));
+const SYN={cancer:["cancer","malignant","carcinoma","tumor"],corazon:["heart","cardiac","attack","infarto","cardiaco"],infarto:["heart","attack","cardiaco"],derrame:["stroke","cerebrovascular"],edad:["age","edades","issue"],anos:["edad","edades"],espera:["waiting","period","espera","dias"],preexistente:["preexisting","pre","existing","condition"],firma:["signature","sign","firmar"],firmar:["signature","sign"],consentimiento:["consent","authorization"],banco:["bank","account","eft","draft"],cuenta:["account","bank"],pago:["payment","premium","pay","draft"],prima:["premium"],salud:["health","medical","questions"],aplicacion:["application","app"],beneficiario:["beneficiary"],hijo:["child","children","dependent","hijos"],hijos:["child","children","dependent"],esposo:["spouse"],esposa:["spouse"],conyuge:["spouse"],cancelar:["cancel","cancellation","terminate","free","look"],reembolso:["return","premium","refund"],exclusiones:["exclusions","limitations","exclusiones","limitaciones"],excluye:["exclusions","limitations","exclusiones"],medicamento:["medication","prescription","drug"],medicamentos:["medication","prescription","drug"],diabetes:["diabetes","insulin"],embarazo:["pregnancy","pregnant","embarazada"],fumador:["tobacco","smoker","tabaco"],fuma:["tobacco","smoker","tabaco"],reemplazo:["replacement","replace"],agente:["agent","producer"],hospital:["hospital","hospitalizacion","confinement"],emergencia:["emergency","emergencias"],ambulancia:["ambulance"]};
+function toks(s){return fold(s).split(/[^a-z0-9$]+/).filter(w=>w.length>1&&!STOP.has(w))}
+function expand(ws){const o=new Set(ws);for(const w of ws)(SYN[w]||[]).forEach(x=>o.add(x));return[...o]}
+function build(){const df={};let tl=0;const D=KB.map(c=>{const tf={};const t=toks(c.t+" "+c.doc);tl+=t.length;for(const w of t)tf[w]=(tf[w]||0)+1;for(const w in tf)df[w]=(df[w]||0)+1;return{tf,len:t.length}});idx={D,df,avg:tl/Math.max(1,D.length),N:D.length}}
+const HINT={aa:/accident ?assure/,ha:/hospital ?assure/,hosp:/hospital|hospitaliz|indemniz/,acc:/accident|lesion|fractur/,ac:/cancer|enfermedad|grave|critical|active care|corazon|infarto|derrame/,app:/aplicacion|consentimiento|firma|docusign/};
+function hints(fq){let h=Object.keys(HINT).filter(x=>HINT[x].test(fq));if(h.includes("aa"))h=h.filter(x=>x!=="acc");if(h.includes("ha"))h=h.filter(x=>x!=="hosp");return h}
+function search(q,p,k){const ws=expand(toks(q));const fq=fold(q);const hint=hints(fq);const r=[];idx.D.forEach((d,i)=>{if(p!=="all"&&KB[i].p!==p)return;let s=0;for(const w of ws){const f=d.tf[w];if(!f)continue;const idf=Math.log(1+(idx.N-idx.df[w]+.5)/(idx.df[w]+.5));s+=idf*f*2.2/(f+1.2*(.25+.75*d.len/idx.avg))}if(s>0)r.push([s*(KB[i].g?1.4:1)*(hint.includes(KB[i].p)?1.8:1),i])});r.sort((a,b)=>b[0]-a[0]);return r.slice(0,k).map(x=>x[1])}
+function hl(t,q){const ws=expand(toks(q)).filter(w=>w.length>2);let h=esc(t);if(!ws.length)return h;const re=new RegExp("("+ws.map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|")+")","gi");return h.split(/(<[^>]+>)/).map(seg=>seg.startsWith("<")?seg:seg.replace(re,m=>fold(m)?"<mark>"+m+"</mark>":m)).join("")}
+function chips(){$("#chips").innerHTML=PRODS.map(([id,n])=>`<button type="button" class="chip" data-p="${id}" aria-pressed="${id===prod}">${esc(n)}</button>`).join("")}
+$("#chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;prod=b.dataset.p;chips()});
+$("#sugs").innerHTML=SUGS.map(s=>`<button type="button" class="sug">${esc(s)}</button>`).join("");
+$("#sugs").addEventListener("click",e=>{const b=e.target.closest(".sug");if(!b)return;$("#q").value=b.textContent;ask()});
+chips();
+function srcHTML(ids,q){return ids.map(i=>{const c=KB[i];return`<details><summary>${esc(c.doc)} <span>· ${c.sec?esc(c.sec)+" · ":""}pág. ${c.pg} del PDF</span></summary><pre>${hl(c.t,q)}</pre></details>`}).join("")}
+function prompt(q,ids,fm){const ctx=ids.map((i,n)=>{const c=KB[i];return`[Fuente ${n+1}] Producto: ${c.prod} | Documento: ${c.doc} | ${c.sec?c.sec+' | ':''}Página ${c.pg} del PDF\n${c.t}`}).join("\n\n---\n\n");
+const fx=fm?`\n\nRESPUESTA VERIFICADA (ya revisada contra la guía; úsala si contesta la pregunta):\n${fm.a}\n`:"";
+return`Eres el asistente de consulta de pólizas de Washington National para agentes de seguros. El agente muchas veces está en una llamada con un cliente y necesita la respuesta YA.\n\nREGLAS:\n- Da la respuesta directa. NUNCA mandes al agente a leer la guía, a revisar un documento ni a "consultar la sección". Tú lees las fuentes y le das el dato.\n- Responde SOLO con lo que dicen las fuentes de abajo. No inventes ni uses conocimiento propio. Antes de responder, verifica que el dato aparezca en las fuentes.\n- Si de verdad no está en las fuentes, dilo en una línea: "Eso no lo tengo confirmado; consúltalo con tu gerente." y da lo más cercano que sí está confirmado.\n- Responde en español aunque la fuente esté en inglés.\n- Corto: primero la respuesta en 1 o 2 frases; luego, solo si hace falta, hasta 4 viñetas con condiciones, límites o plazos. Copia cifras y plazos tal cual.\n- Si cambia por nivel, plan o estado, dilo.\n- NO digas de dónde sale el dato: no menciones guía, sección, página, folleto ni "según la guía". Solo contesta la pregunta.\n- Antes de responder, verifica que cada cifra, plazo y condición que digas esté en las fuentes. Si las fuentes contestan la pregunta aunque sea en parte, contesta con eso; no digas que no está confirmado.\n- Hospital Assure tiene las mismas reglas de suscripción (edades, preguntas de salud, peso y estatura, preexistentes, Medicare, quién se asegura) que la Indemnización hospitalaria; solo cambian beneficios, cláusulas y estados.\n- EMBARAZO (las dos pólizas de hospital): manda lo que dicen las fuentes, explicado así: no puede comprar si ya está embarazada o en tratamiento de fertilidad; el parto normal se cubre después de 10 meses desde la vigencia, que son 31 días más 9 meses de embarazo, así que puede planificar el embarazo cuando la póliza esté emitida, aprobada, pagada y vigente y pasaron 31 días; in vitro igual; si sale embarazada antes de la vigencia o en esos 31 días, ese parto no se cubre; las complicaciones se cubren como cualquier beneficio, incluso si da a luz antes de 10 meses por complicación ya cumplida la suscripción; el bebé que nace con una condición se cubre si la póliza ya estaba emitida; el aborto no se cubre.\n- Texto plano sin asteriscos ni encabezados; usa "• " para viñetas.${fx}\nFUENTES:\n${ctx}\n\nPREGUNTA DEL AGENTE: ${q}`}
+let last=null;
+const GEN=new Set("paga pagar pagan cubre cubren poliza polizas cliente clientes puedo puede pasa quiero hago hacer como cuando cuanto cuantos donde dia dias tengo ya le da dan sale va".split(" "));let FAQ=[],fidx=null,faqAlt=[];
+const stem=w=>w.length>5?w.slice(0,5):w;
+function buildFaq(){const df={};const D=FAQ.map(f=>{const q=new Set(toks(f.q.join(" ")).map(stem)),a=new Set(toks(f.a).map(stem));for(const w of new Set([...q,...a]))df[w]=(df[w]||0)+1;return{q,a}});fidx={D,df,N:D.length}}
+function faqMatch(q,p){if(!fidx)return null;const qt=[...new Set(toks(q))];if(!qt.length)return null;const ws=expand(qt);const fq=fold(q);const hint=hints(fq);
+const cw=qt.filter(w=>!GEN.has(w));const qs=cw.length?cw:qt;
+let tot=0;const idf=w=>Math.log(1+fidx.N/((fidx.df[stem(w)]||0)+.5));for(const w of qs)tot+=idf(w);
+let best=null,bs=0;const al2=[];fidx.D.forEach((d,i)=>{const f=FAQ[i];if(f.p!=="gen"){if(p!=="all"&&f.p!==p)return;if(p==="all"&&hint.length&&!hint.includes(f.p))return}const m=w=>{const al=(SYN[w]||[]).concat(w).map(stem);return al.some(x=>d.q.has(x))?1:al.some(x=>d.a.has(x))?.45:0};let s=0,hq=0,s2=0,t2=0;for(const w of qs){const v=m(w);s+=idf(w)*v;if(v===1)hq++}for(const w of qt){s2+=idf(w)*m(w);t2+=idf(w)}const sc=hq?s/tot+.15*s2/t2:0;if(sc>=.3)al2.push([sc,f]);if(sc>bs){bs=sc;best=f}});
+faqAlt=al2.sort((a,b)=>b[0]-a[0]).filter(x=>x[1]!==best||bs<.62).slice(0,3).map(x=>x[1]);return bs>=.62?best:null}
+function sentences(t){return t.replace(/\n(?=\s*[•–—-]\s)/g,"\n§").replace(/\s*\n\s*/g," ").split(/§|(?<=[.:;])\s+(?=[A-ZÁÉÍÓÚÑ•])/).map(s=>s.replace(/\s+/g," ").trim()).filter(s=>s.length>25&&s.length<420)}
+function extract(q,ids){const ws=expand(toks(q).filter(w=>!GEN.has(w)));if(!ws.length)return[];const seen=new Set();const c=[];ids.filter(i=>!/ompletar|completada/i.test(KB[i].sec||"")).slice(0,3).forEach((i,r)=>{for(const s of sentences(KB[i].t)){const k=fold(s).slice(0,60);if(seen.has(k))continue;seen.add(k);const st=new Set(toks(s));let sc=0;for(const w of ws)if(st.has(w))sc+=Math.log(1+idx.N/(idx.df[w]||1));if(sc>0)c.push({s,sc:sc*(1-r*.15),i})}});c.sort((x,y)=>y.sc-x.sc);return c.slice(0,4)}
+function cite(c){return(c.doc.startsWith("Guía")?c.doc.replace(/ ·.*?([A-Z]\d.*)$/," ($1)"):c.doc)+(c.sec?", "+c.sec:"")+", pág. "+c.pg+" del PDF"}
+async function ask(){const q=$("#q").value.trim();if(!q||busy)return;if(!idx){$("#st").textContent="Cargando las guías…";return}
+busy=true;$("#go").disabled=true;
+const ids=search(q,prod,sample?9:5);const fm=faqMatch(q,prod);
+if(last)$("#hist").insertAdjacentHTML("afterbegin",last);
+const box=document.createElement("div");box.className="ans";
+box.innerHTML=`<p class="q">${esc(q)}</p><span class="mode"></span><div class="out"></div><p class="src"></p><div class="srcs"></div>`;
+$("#res").replaceChildren(box);const out=box.querySelector(".out"),mode=box.querySelector(".mode"),srcEl=box.querySelector(".src");
+if(!$("#hist h3")&&last)$("#hist").insertAdjacentHTML("afterbegin","<h3>Preguntas anteriores</h3>");
+if(!ids.length&&!fm){sugg(box);mode.textContent="Sin respuesta confirmada";out.textContent="No tengo esa respuesta confirmada. Escríbelo con otras palabras (por ejemplo: período de espera, edad, preexistente, observación, fractura) o confírmalo con tu gerente.";done(box);return}
+
+out.before(remBox());
+if(ids.length)box.querySelector(".srcs").innerHTML="<details class='more'><summary>Ver el texto exacto de la guía</summary>"+srcHTML(ids.slice(0,4),q)+"</details>";
+const fallback=()=>{if(fm){mode.textContent="Respuesta";out.textContent=fm.a;return fm.a}
+ const ex=extract(q,ids);if(!ex.length){sugg(box);mode.textContent="Sin respuesta confirmada";out.textContent="No tengo esa respuesta confirmada. Escríbelo con otras palabras o confírmalo con tu gerente.";return""}
+ mode.textContent="Respuesta";const txt=ex.map(x=>"• "+x.s).join("\n");out.textContent=txt;return txt};
+let finalText="";
+if(sample&&!fm){mode.textContent="Respuesta";out.textContent="Buscando la respuesta…";$("#st").textContent="";
+ try{const r=await sample(prompt(q,ids,fm),{onText:({text})=>{out.textContent=text}});out.textContent=r.text;finalText=r.text}
+ catch(e){if(e&&e.code==="not_granted")sample=null;finalText=fallback()}}
+else finalText=fallback();
+if(finalText){const TIP="Si tienes más dudas, consulta la Guía del Agente del producto.";const tp=document.createElement("p");tp.className="tip";tp.textContent=TIP;srcEl.after(tp);finalText=REM+"\n\n"+finalText+"\n\n"+TIP;const b=document.createElement("button");b.className="copy";b.type="button";b.textContent="Copiar respuesta";b.onclick=async()=>{try{await navigator.clipboard.writeText(q+"\n\n"+finalText);b.textContent="Copiada"}catch(e){b.textContent="No se pudo copiar"}};tp.after(b)}
+done(box)}
+function sugg(box){if(!faqAlt.length)return;const d=document.createElement("div");d.className="alt";d.innerHTML="<p>Preguntas parecidas que sí puedo contestar:</p>";faqAlt.forEach(f=>{const b=document.createElement("button");b.type="button";b.textContent=f.q[0].charAt(0).toUpperCase()+f.q[0].slice(1)+"?";b.onclick=()=>{$("#q").value=f.q[0];ask()};d.appendChild(b)});box.querySelector(".out").after(d)}
+const REM="Recuerda: el cliente debe firmar el consentimiento en cada aplicación. Presiona el botón para descargarlo.";
+function remBox(){const d=document.createElement("div");d.className="rem";const p=document.createElement("p");p.textContent=REM;const b=document.createElement("button");b.type="button";b.className="cons";b.textContent="Descargar consentimiento (PDF)";const m=document.createElement("span");m.className="consmsg";m.setAttribute("role","status");d.append(p,b,m);return d}
+function consDl(btn){const msg=btn.nextElementSibling;const a=document.createElement("a");a.href=window.CONS_PDF||"consentimiento.pdf";a.download="Consentimiento_WN-FRM-3023-SP.pdf";document.body.appendChild(a);a.click();a.remove();if(msg&&msg.classList.contains("consmsg"))msg.textContent="Listo, descargado."}
+document.addEventListener("click",e=>{const b=e.target.closest("button.cons");if(b)consDl(b)});
+function done(box){busy=false;$("#go").disabled=false;last=box.outerHTML.replace('class="ans"','class="ans" style="opacity:.8"')}
+$("#f").addEventListener("submit",e=>{e.preventDefault();ask()});
+$("#q").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();ask()}});
+$("#st").textContent="Cargando las guías (unos segundos)…";
+Promise.all([fetch("kb.json").then(r=>r.json()),fetch("faq.json").then(r=>r.json()).catch(()=>[])]).then(([d,f])=>{KB=d;build();FAQ=f;buildFaq();$("#st").textContent=""}).catch(()=>{$("#st").textContent="No se pudieron cargar las guías. Recarga la página."});
+}
+</script>
+</body>
+</html>
