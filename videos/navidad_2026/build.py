@@ -4,7 +4,8 @@ import sys,os,json,subprocess,numpy as np,cv2
 SRC,FOT,OUT=sys.argv[1:4]
 W,H,FPS=1080,1920,30
 # (archivo, [(ini,fin)...])  - solo los momentos con acción: recibe, saca el regalo, reacciona
-PLAN=[('v','IMG_6262.MOV',[(5.0,8.0),(26.0,29.5),(33.0,38.5)]),
+PLAN=[('resumen',None,6.5),
+      ('v','IMG_6262.MOV',[(5.0,8.0),(26.0,29.5),(33.0,38.5)]),
       ('v','IMG_6263.MOV',[(0.0,2.5),(14.0,18.0),(39.0,45.5)]),
       ('v','IMG_3814.MOV',[(9.0,12.0),(20.5,25.0),(49.5,56.0)]),
       ('f','IMG_6276.jpg',2.5),
