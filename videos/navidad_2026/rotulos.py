@@ -22,4 +22,9 @@ ev=[f"Dialogue: 1,{ts(0.3)},{ts(5.2)},Cursiva,,0,0,0,,{{\\pos(540,230)\\fad(400,
     f"Dialogue: 1,{ts(1.1)},{ts(5.2)},Linea,,0,0,0,,{{\\pos(540,530)\\fad(300,350)}}MANAGERS LAB",
     f"Dialogue: 1,{ts(F)},{ts(TOT)},Cursiva,,0,0,0,,{{\\pos(540,860)\\fad(400,400)\\fs190}}¡Feliz Navidad!",
     f"Dialogue: 1,{ts(F+0.5)},{ts(TOT)},Firma,,0,0,0,,{{\\pos(540,1060)\\fad(300,400)}}Sammy García · @sammygarcia"]
+NOMBRES=[(0.0,12.0,'Dayana Parra'),(12.0,25.0,'Rubén Mata'),(25.0,41.5,'Eleymar Longart'),(41.5,44.0,'Fabiana García'),
+ (44.0,59.5,'Mariana Parra & Justin Matos'),(59.5,73.5,'Migdalia Pipia'),(73.5,90.5,'Nelly Olivares'),(90.5,103.5,'Lino & Yvez')]
+for a,b,n in NOMBRES:  # a la altura de las rodillas, cursiva roja
+    fs=140 if len(n)<18 else 108
+    ev.append(f"Dialogue: 2,{ts(a+0.15)},{ts(b-0.1)},Cursiva,,0,0,0,,{{\\pos(540,1580)\\fad(300,250)\\fs{fs}}}{n.replace(' ','\\h\\h')}")
 open(out,'w').write(hdr+"\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"+"\n".join(ev)+"\n")
