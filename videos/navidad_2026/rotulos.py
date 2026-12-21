@@ -20,8 +20,13 @@ ev=[f"Dialogue: 1,{ts(0.3)},{ts(5.2)},Cursiva,,0,0,0,,{{\\pos(540,230)\\fad(400,
     f"Dialogue: 1,{ts(0.8)},{ts(5.2)},Peq,,0,0,0,,{{\\pos(540,360)\\fad(300,350)}}a los",
     f"Dialogue: 1,{ts(0.9)},{ts(5.2)},Linea,,0,0,0,,{{\\pos(540,440)\\fad(300,350)}}TOP PRODUCERS",
     f"Dialogue: 1,{ts(1.1)},{ts(5.2)},Linea,,0,0,0,,{{\\pos(540,530)\\fad(300,350)}}MANAGERS LAB",
-    f"Dialogue: 1,{ts(F)},{ts(TOT)},Cursiva,,0,0,0,,{{\\pos(540,860)\\fad(400,400)\\fs190}}¡Feliz Navidad!",
-    f"Dialogue: 1,{ts(F+0.5)},{ts(TOT)},Firma,,0,0,0,,{{\\pos(540,1060)\\fad(300,400)}}Sammy García · @sammygarcia"]
+    ]
+R=TOT-6.5  # página resumen
+ev+=[f"Dialogue: 2,{ts(R+1.6)},{ts(TOT)},Cursiva,,0,0,0,,{{\\pos(540,835)\\fad(400,300)\\fs150}}Felicitaciones",
+     f"Dialogue: 2,{ts(R+2.0)},{ts(TOT)},Linea,,0,0,0,,{{\\pos(540,950)\\fad(300,300)\\fs62}}TOP MANAGERS PRODUCERS",
+     f"Dialogue: 2,{ts(R+2.2)},{ts(TOT)},Peq,,0,0,0,,{{\\pos(540,1020)\\fad(300,300)}}de LAB",
+     f"Dialogue: 2,{ts(R+2.8)},{ts(TOT)},Cursiva,,0,0,0,,{{\\pos(540,1095)\\fad(400,300)\\fs130}}¡Feliz\\h\\hNavidad!!",
+     f"Dialogue: 2,{ts(R+3.2)},{ts(TOT)},Firma,,0,0,0,,{{\\pos(540,1882)\\fad(300,300)\\fs36}}Sammy García · @sammygarcia"]
 NOMBRES=[(0.0,12.0,'Dayana Parra'),(12.0,25.0,'Rubén Mata'),(25.0,41.5,'Eleymar Longart'),(41.5,44.0,'Fabiana García'),
  (44.0,59.5,'Mariana Parra & Justin Matos'),(59.5,73.5,'Migdalia Pipia'),(73.5,90.5,'Nelly Olivares'),(90.5,103.5,'Lino & Yvez')]
 for a,b,n in NOMBRES:  # a la altura de las rodillas, cursiva roja

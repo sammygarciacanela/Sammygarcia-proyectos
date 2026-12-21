@@ -32,7 +32,7 @@ for kind,tr,lev in SEC:
             tt+=d
         bars=chs
     else:
-        bars=['G','D7'] if kind=='intro' else ['G','G']
+        bars=['G','D7'] if kind=='intro' else ['G','C','G','G']
         if kind=='outro':
             for k,(n,d) in enumerate([('D5',Q),('B4',Q),('G4',Q),('D5',Q),('G5',W)]):
                 add(0,t+k*Q,p(n)+12+tr,100,d)
