@@ -1,7 +1,7 @@
 # Manual de Sammy García para Claude
 
 Lee esto antes de cada tarea. Si te falta un dato de Sammy o de su negocio, búscalo primero en los sitios de abajo;
-si no está, pregúntaselo una sola vez y guárdalo aquí.
+si no está, pregúntaselo una sola vez. No guardes datos del negocio en este repositorio mientras sea público.
 
 ## Quién es
 - Gerente de Washington National en Florida Central, con la marca Central Florida Advisor Group (CFAG).
